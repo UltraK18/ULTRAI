@@ -1,143 +1,112 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ultrai-mark-dark.svg">
+  <img src="./assets/ultrai-mark-light.svg" alt="" width="64">
+</picture>
+
 # ULTRAI
 
-一款持续运行的 Windows 桌面 AI 工作应用。单一窗口内集成四种模式——对话、在真实项目文件夹中构建、在画布上设计、生成图像与视频——并支持任务调度、多智能体协作,以及将手机作为第二屏幕。
+**一个与 AI 协作的桌面应用——对话、代码、设计与媒体，<br>沿用你已有的订阅。**
 
-[English](./README.md) | [中文(简体)](./README.zh.md) | [中文(繁體)](./README.zht.md) | [한국어](./README.ko.md) | [Deutsch](./README.de.md) | [Español](./README.es.md) | [Français](./README.fr.md) | [Dansk](./README.da.md) | [日本語](./README.ja.md) | [Polski](./README.pl.md) | [Русский](./README.ru.md) | [العربية](./README.ar.md) | [Norsk](./README.no.md) | [Português (Brasil)](./README.br.md) | [ไทย](./README.th.md) | [Bosanski](./README.bs.md) | [Türkçe](./README.tr.md)
+[下载](https://github.com/UltraK18/ULTRAI/releases) · [问题反馈](https://github.com/UltraK18/ULTRAI/issues) · [语言](#languages)
 
-[![Latest Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat-square)](https://github.com/UltraK18/ULTRAI/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/UltraK18/ULTRAI/total?style=flat-square)](https://github.com/UltraK18/ULTRAI/releases)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=flat-square)
-![License](https://img.shields.io/badge/license-Freeware-green?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
 
-> 本仓库仅用于**发布分发**。源代码不在此公开。
+</div>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+  </picture>
+</p>
+
+ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文件夹中编写代码、在实时预览旁设计页面和界面，以及在画布上生成图像和视频。它可以登录你已经付费的套餐——Claude、ChatGPT、Google AI、GitHub Copilot、Grok——也可以使用 API 密钥。
+
+应用和你的对话都保留在你的电脑上。请求直接发送给你连接的服务商，中间没有任何 ULTRAI 服务器。
 
 ## 下载
 
-支持 Windows 10 / 11(x64)。需要 WebView2 运行时,该组件在大多数 Windows 安装中已预置。
-
-**[下载最新版本](https://github.com/UltraK18/ULTRAI/releases/latest)**——获取 `ULTRAI_x.y.z_x64_en-US.msi` 并运行。
-
-之后应用会自行处理更新:启动时及运行期间会定期检查新版本,发现可用更新时会提示你,并原地完成安装。
-
-## 四种模式,一个窗口
-
-每种模式都是为特定用途打造的独立界面,拥有各自的工具和智能体——但始终是同一个应用、同一套设置、同一处保存历史记录的地方。
-
-| 模式 | 界面 | 你能做什么 |
+| 系统 | 安装包 | |
 | :--- | :--- | :--- |
-| **Chat** | 对话 | 任意服务商与模型,按消息设置推理强度,含引用的深度研究,支持文件与图片输入 |
-| **Code** | 真实项目文件夹 | 文件树、审阅面板中的差异对比、聊天旁的终端、任何改动落盘前的权限确认 |
-| **Design** | 实时画布 + 设计师智能体 | 界面在构建过程中实时渲染于聊天旁;完成后的成果以真实文件形式交给 Code |
-| **Studio** | 自由画布 + 聊天 | 生成图像与视频,放置并重新排列,拖入自己的文件,持续在现有内容上迭代 |
+| Windows 10 / 11 (x64) | `.msi` | 可自行原地更新 |
+| Linux (x64) | `.deb` · `.rpm` · `.AppImage` | 有新版本时应用会提醒你 |
+| macOS (Apple 芯片 · Intel) | `.dmg` | 未经 Apple 公证，首次启动会被 macOS 阻止——请在“隐私与安全性 › 仍要打开”中允许 |
 
-切换模式不会重启任何东西——每种模式各自保留自己的对话,侧边栏只显示当前所在模式下的对话。
+请从 **[发布页面](https://github.com/UltraK18/ULTRAI/releases)** 下载。每次发布都会构建 Windows 版；Linux 和 macOS 版只随较大的版本一起发布，因此请选择列出了你所用系统安装包的最新版本。
 
-## 界面本身就是重点
+## 四种模式
 
-这一领域的多数工具本质上是终端或套壳网页。ULTRAI 是一款经过设计、而非拼装而成的桌面应用。
+- **对话** — 与任意已连接的模型交谈。每个对话都有独立的工作文件夹，助手可以在其中写入和运行内容，不会碰到你的文件。项目、记忆和深度研究也都在这里。
+- **代码** — 在真实的项目文件夹中工作。助手读取并修改实际的文件，改动由你来审阅。
+- **设计** — 在实时预览旁构建页面和界面。
+- **工作室** — 在无限画布上处理图像和视频。生成、摆放、重新排列，并不断打磨已有的内容。
 
-- **真正的玻璃质感**——悬浮表面运行的是一套小型渲染引擎,而非模糊滤镜。它为边框烘焙法线贴图并据此绘制高光,同时对表面下方的内容进行位移,使边缘产生折射效果。开关和滑块等控件更进一步,基于折射率与厚度求解斯涅耳折射,让滑块能够弯曲其下方的轨道。CSS 的毛玻璃效果做不到这一点,差异体现在每一处边缘上。
-- **超椭圆圆角**——面板采用超椭圆(squircle)而非圆弧,曲线过渡到直边时不会出现 `border-radius` 那种生硬的平直段。
-- **两套主题,皆经推敲**——明暗主题基于同一套带微冷色调的混凝土灰色板,经过调校,两端都不会显得刺眼。每个界面元素都对应一个设计令牌(token),因此整个应用统一联动,不会因界面不同而各自漂移。
-- **刻意的克制**——产品中不使用任何表情符号,不使用感叹号,不做夸张的宣传。每个面板只承载单一表面,层次感来自边缘光与阴影,而非层层嵌套的方框。
-- **无缝窗口**——32 像素高的标题栏采用 Windows 11 规格,与应用背景同色,因此窗口外框不会显得像是内容上方独立的一条装饰。
-- **移动端是不同的布局,而非缩小版**——底部弹出面板、全宽控件、适合触控的点击区域,由设备类型而非窗口宽度决定。
+各模式共享设置、模型和已连接的工具。切换模式不会打断其他模式中正在运行的工作。
 
-## 基于真实模型的生成能力
+<!-- shots:modes -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
+    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
+    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+  </picture>
+</p>
+<!-- /shots:modes -->
 
-Studio 并非单一的图像生成接口。它会针对每个任务从模型目录中选取,并告诉你使用了哪个模型、原因是什么。
+## 沿用你已有的订阅
 
-- **视频**——Veo 3.1 与 Veo 3.0(及其快速版本)、Sora 2 与 Sora 2 Pro、Grok Imagine Video、Gemini Omni Flash
-- **图像**——GPT Image 2 与 1.5、Gemini 3 Pro Image、Gemini 3.1 Flash Image(及 Flash Lite)、Grok Imagine Image
-- **视频输入,视频输出**——可将已有片段作为输入,而不仅限于文字提示
-- **自我核查生成结果**——从生成内容中回抽帧画面进行查看,并据此判断是否需要重新生成
-- **时长、宽高比与画质由你决定**——要求 30 秒,就会生成 30 秒,并且是你要求的画幅
+| 你已拥有 | ULTRAI 的连接方式 |
+| :--- | :--- |
+| Claude Pro / Max | 你电脑上的 Claude Code |
+| ChatGPT Plus / Pro | 登录 ChatGPT |
+| Google AI 订阅 | 你电脑上的 Antigravity CLI |
+| GitHub Copilot | 登录 GitHub |
+| SuperGrok / X Premium+ | 登录 xAI |
+| API 密钥 | Anthropic、OpenAI、Google 等，或任何兼容 OpenAI 的服务器 |
 
-能够使用哪些模型,取决于你连接的服务商账号(Vertex AI、OpenAI、xAI)。
+可以同时连接多个，并为每条消息单独选择模型。
 
-## ULTRA 模式——多智能体协作完成一项任务
+## 不止是聊天窗口
 
-适用于单个上下文容纳不下的大型任务。ULTRA 会将任务拆分为多个子任务,分阶段调度多个智能体执行,并在结果合并前进行**独立验证**——由评审者与对抗性检查完成,而非同一个智能体自我评分。你可以全程观察运行过程,并随时介入。模型与推理强度按角色分别设置,因此可以刻意让低成本的执行者与高成本的验证者来自不同的服务商。
+- **定时任务** — 说一句“每个工作日 9 点”，它就会成为绑定在这个对话上的真实任务。时间一到，任务会出现在同一个对话里，工作随即开始。
+- **目标** — 设定目标后，由独立的评估来判断每一轮。助手不能自行宣布完成。
+- **深度研究** — 规划问题，并行搜索和阅读，写出带引用的报告，并以文件形式保存。
+- **ULTRA** — 适用于在代码项目中需要分头推进的工作：规划者、使用你指定模型并行工作的执行者、验证，最后合并。
+- **会话互通** — 一个会话可以把工作交给另一个会话，不限模式。在对话模式中，也可以把任务交给代码项目，或送到工作室的画布上。
+- **你的手机** — 开启服务器后，在手机浏览器中打开同一个应用。同样的对话，两边实时同步。
+- **你自己的 Chrome** — 借助浏览器扩展，助手在你平时使用的 Chrome 中、在它专属的标签页组里工作。
+- **看得见的记忆** — 记忆就是你磁盘上的 Markdown 文件。每一行都可以在设置中查看、编辑或删除。
 
-## 它会准时赴约
+## 随你修改
 
-说一句“每个工作日 9 点”或“两小时后”,它就会变成一项真正的任务,而不只是一条备忘。任务触发时,会作为该对话中的一轮消息到达,AI 随即开始处理。
+智能体、技能以及系统提示词的各个部分，都是 `~/.ultrai` 下的普通 Markdown 文件。你可以在设置中编辑，也可以用自己的编辑器修改；内置的版本随时可以恢复。MCP 服务器可以接入单个对话、单个项目，或全部。
 
-- 日历与列表展示所有已登记的任务;下一次运行时间显示在侧边栏底部
-- 任务到期时应用未开启?它会计算错过的内容,合并为一次补做运行
-- `/loop` 会按你设定的轮数重复执行任务
+## 隐私
 
-## AI 无法自行宣布完成的目标
-
-为一段对话设定目标后,完成与否由独立评估把关。执行任务的智能体本身无权判定任务已经完成。
-
-## 深入挖掘的研究,以及动手前的提问
-
-**深度研究**会先规划切入角度,再由多个子智能体并行搜索与阅读,并为找到的内容标注引用。日常搜索的要求同样严格:模型被要求进行搜索而非凭空猜测,使用当前日期而非训练数据中残留的年份,并在给出现在时态的结论前进行核实。研究结果以客观公允的方式呈现,来源以内联形式标注。
-
-**深度访谈**——当请求描述不够明确时,它会将对话转为结构化访谈,在动手之前先确认你的真实需求。
-
-## 在你做其他事情时持续运行的任务
-
-耗时较长的任务不会占用窗口、阻塞其他操作。
-
-- **后台运行**——将任务交出后,它会以对话分支或子智能体的形式隔离运行,遇到阻碍时可在运行途中申请更多权限。
-- **实时监控栏**——底部的状态栏同时展示所有进行中的任务:你自己发起的后台任务、其他地方启动的任务、正在运行的子智能体调用、ULTRA 运行,以及运行时间较长的任何 shell 命令。点击即可跳转查看任意一项。
-- **分支对话**——可从任意节点分出新分支进行尝试而不影响原对话,并可通过消息索引在各分支间跳转。
-
-## 模式之间的任务交接
-
-工作不会被困在最初发起的模式中。Design 会将完成的界面以真实文件的形式交给 Code。Code 会话之间可以互相传递问题与结果。Studio 会将智能体生成的内容直接放置到画布上。每一次交接传递的都是真实的文件或真实的对话轮次,而不是复制粘贴的文本块。
-
-## 一个 AI 可以自由使用、又不会触碰你文件的工作空间
-
-Chat 模式拥有自己独立的磁盘暂存空间。AI 可以在其中自由写入、读取、运行与修改内容——草稿、脚本、中间文件——无需每一步都征求你的许可,也不会涉足你的文件夹。你完全不必关心它在哪里,只需要拿到结果;除非你主动指向自己的目录,否则它们始终不会被触碰。
-
-## 会话之间可以互相通信
-
-在 Code 模式中,一个会话可以将问题或结果传递给另一个会话——负责后端的会话可以向了解前端的会话提问。消息会作为真实的一轮对话到达对方会话。通道由你手动开启,不会自动连接。
-
-## 你的手机就是第二块屏幕
-
-开启服务后,在同一网络下的手机浏览器中打开 ULTRAI 即可使用。移动端布局专为触控设计——底部弹出面板、全宽控件——而非桌面版的缩小版本。对话、模型与设置均为共享,可以从中断的地方继续。
-
-## 让它成为你的专属工具
-
-以下每一项都是磁盘上的一份普通文件,你可以读取、编辑并进行版本管理。
-
-- **智能体(Agents)**——`~/.ultrai/agents/*.md`。文件头部的 frontmatter 决定一切:该智能体出现在哪些模式中、可使用哪些工具、获得哪些提示词片段、被允许使用哪些功能(研究、目标、访谈)。可在设置中编辑,内置智能体可随时恢复为初始状态。
-- **技能(Skills)**——`~/.ultrai/skills/*/SKILL.md`。模型可调用的可复用指令,你也可以通过斜杠命令直接调用。每项技能均可单独开关。
-- **提示词模块(Prompt modules)**——系统提示词由一套模块目录组装而成,每个智能体的 frontmatter 决定获取哪些片段。不声明任何内容时,智能体的提示词与默认版本逐字节相同;主动选用则可改变其思考方式。每种模式都配有针对该类工作单独构建的提示词,而非用一套提示词硬套所有场景。
-- **MCP 服务器**——在 `ultrai.jsonc` 中声明。可本地可远程,按需配置认证,并可逐个服务器单独开关。
-- **记忆(Memory)**——分为三类存放(关于你、主题、领域),摘要会被自动注入,细节按需取用,并定期执行清理以合并重复与冲突的内容。仅限 Chat 模式使用,所有条目均可在设置中查看与删除。
-- **服务商(Providers)**——支持 Anthropic、OpenAI、Google、Google Vertex、xAI、OpenRouter 及自定义端点,使用你自己的密钥。
-
-## 你的数据只保存在你的电脑上
-
-对话与设置**仅**存储在你自己的设备上。不存在 ULTRAI 服务器——你的对话只会发送给你自己连接的 AI 服务商,并使用你自己的密钥。
-
-不收集任何数据,不含遥测。
-
-## 快速开始
-
-1. **连接服务商**——在“设置 → Providers”中添加你的 API 密钥。
-2. **选择模型**——模型与推理强度位于输入框右侧。
-3. **选择模式**——位于侧边栏顶部的标签页。
-4. **开始工作**——在 Code 模式下打开一个文件夹;其他模式下直接开始对话即可。
-5. **交办任务**——说一句“每晚帮我总结当天的情况”,它会自行接手执行。
+对话和设置都保存在你的电脑上。没有 ULTRAI 账号，没有 ULTRAI 服务器，也没有遥测。
 
 ## 技术栈
 
-一款基于 Tauri 2 构建的原生 Windows 应用。界面使用 SolidJS 构建;后端以单一二进制文件的形式随应用一同打包。
+基于 Tauri 2 和 SolidJS 构建，Rust 后端打包为单个二进制文件。
 
-## 反馈
+<a name="languages"></a>
 
-缺陷报告与功能请求请提交至 [Issues](https://github.com/UltraK18/ULTRAI/issues)。
+## 语言
 
-## 许可
+[English](./README.md) · [한국어](./README.ko.md) · [日本語](./README.ja.md) · [中文(简体)](./README.zh.md) · [中文(繁體)](./README.zht.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.br.md) · [Русский](./README.ru.md) · [Polski](./README.pl.md) · [Türkçe](./README.tr.md) · [العربية](./README.ar.md) · [ไทย](./README.th.md) · [Dansk](./README.da.md) · [Norsk](./README.no.md) · [Bosanski](./README.bs.md)
 
-ULTRAI 为免费软件(Freeware),个人及商业用途均可免费使用。源代码不公开。
+## 许可证
 
-ULTRAI 起初是 [opencode](https://github.com/sst/opencode) 的一个分支(fork),此后已在其基础上大幅重构,但仍包含部分 opencode 代码,该部分代码采用 MIT 许可——版权所有 (c) 2025 opencode。完整的 MIT 许可条款收录于随应用附带的声明文件中。
+ULTRAI 是免费软件，个人和商业用途均可免费使用。源代码不公开，本仓库仅用于分发发布版本。
+
+ULTRAI 最初从 [opencode](https://github.com/sst/opencode) 分叉而来，此后经过大幅重建，早已远远超出原项目，但仍包含 opencode 的代码，这部分代码采用 MIT 许可证（Copyright (c) 2025 opencode）。MIT 许可证全文完整收录在随应用附带的声明文件中。

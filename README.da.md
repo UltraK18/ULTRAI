@@ -1,168 +1,112 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ultrai-mark-dark.svg">
+  <img src="./assets/ultrai-mark-light.svg" alt="" width="64">
+</picture>
+
 # ULTRAI
 
-En Windows-desktopapp til AI-arbejde, der bliver ved. Fire tilstande i ét vindue — tal, byg i en rigtig projektmappe, design på et lærred, generér billeder og video — samt planlægning, kørsler med flere agenter og din telefon som en ekstra skærm.
+**Én skrivebordsapp til arbejde med AI — chat, kode, design og medier,<br>med de abonnementer, du allerede har.**
 
-[English](./README.md) | [中文(简体)](./README.zh.md) | [中文(繁體)](./README.zht.md) | [한국어](./README.ko.md) | [Deutsch](./README.de.md) | [Español](./README.es.md) | [Français](./README.fr.md) | [Dansk](./README.da.md) | [日本語](./README.ja.md) | [Polski](./README.pl.md) | [Русский](./README.ru.md) | [العربية](./README.ar.md) | [Norsk](./README.no.md) | [Português (Brasil)](./README.br.md) | [ไทย](./README.th.md) | [Bosanski](./README.bs.md) | [Türkçe](./README.tr.md)
+[Download](https://github.com/UltraK18/ULTRAI/releases) · [Fejlrapporter](https://github.com/UltraK18/ULTRAI/issues) · [Sprog](#languages)
 
-[![Latest Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat-square)](https://github.com/UltraK18/ULTRAI/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/UltraK18/ULTRAI/total?style=flat-square)](https://github.com/UltraK18/ULTRAI/releases)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=flat-square)
-![License](https://img.shields.io/badge/license-Freeware-green?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
 
-> Dette repository er kun til **udgivelsesdistribution**. Kildekoden er ikke offentliggjort her.
+</div>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+  </picture>
+</p>
+
+ULTRAI samler fire slags AI-arbejde i ét vindue: samtaler, kodning i en rigtig projektmappe, design af sider og brugerflader ved siden af en live-forhåndsvisning samt billed- og videogenerering på et lærred. Appen logger ind på de abonnementer, du allerede betaler for — Claude, ChatGPT, Google AI, GitHub Copilot, Grok — eller bruger API-nøgler.
+
+Appen og dine samtaler bliver på din computer. Forespørgsler går direkte til den udbyder, du har forbundet; der er ingen ULTRAI-server imellem.
 
 ## Download
 
-Windows 10/11 (x64). Kræver WebView2-runtime, som allerede findes i de fleste Windows-installationer.
-
-**[Download den seneste udgivelse](https://github.com/UltraK18/ULTRAI/releases/latest)** — hent `ULTRAI_x.y.z_x64_en-US.msi`, og kør den.
-
-Derefter klarer appen sig selv: den tjekker for nye versioner ved opstart og løbende, gør opmærksom på det, når en er tilgængelig, og installerer den på stedet.
-
-## Fire tilstande, ét vindue
-
-Hver tilstand er en formålsbygget skærm med sine egne værktøjer og sine egne agenter — men én app, ét sæt indstillinger, ét sted hvor din historik ligger.
-
-| Tilstand | Skærmen | Hvad du gør der |
+| System | Pakke | |
 | :--- | :--- | :--- |
-| **Chat** | Samtale | Enhver udbyder og model, ræsoneringsindsats pr. besked, deep research med kildehenvisninger, filer og billeder ind |
-| **Code** | En rigtig projektmappe | Filtræ, diffs i et review-panel, en terminal ved siden af chatten, tilladelsesprompter før noget rører disken |
-| **Design** | Live lærred + designer-agent | Skærme renderes ved siden af chatten, mens de bygges; det færdige arbejde overdrages til Code som rigtige filer |
-| **Studio** | Frit lærred + chat | Generér billeder og video, placér og omarrangér dem, træk dine egne filer ind, bliv ved med at videreudvikle det, der allerede er der |
+| Windows 10 / 11 (x64) | `.msi` | Opdaterer sig selv direkte |
+| Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Appen giver besked, når en ny version er ude |
+| macOS (Apple silicon · Intel) | `.dmg` | Ikke notariseret af Apple — ved første start skal du tillade den under Anonymitet & sikkerhed › Åbn alligevel |
 
-Skift af tilstand genstarter ikke noget — hver tilstand har sine egne samtaler, og sidebjælken viser dem, der hører til der, hvor du er.
+Hent den under **[Udgivelser](https://github.com/UltraK18/ULTRAI/releases)**. Windows-versionen bygges til hver udgivelse; Linux- og macOS-versioner følger med de større udgivelser, så vælg den nyeste udgivelse, der har en pakke til dit system.
 
-## Interfacet er selve pointen
+## Fire tilstande
 
-De fleste værktøjer i dette felt er enten en terminal eller en webside i en wrapper. ULTRAI er en
-desktopapp, der er designet, ikke samlet.
+- **Chat** — Samtaler med enhver forbundet model. Hver chat har sin egen arbejdsmappe, så assistenten kan skrive og køre ting uden at røre dine filer. Projekter, hukommelse og dybdegående research findes her.
+- **Code** — Arbejd i en rigtig projektmappe. Assistenten læser og redigerer de faktiske filer, og du gennemgår, hvad der er ændret.
+- **Design** — Sider og brugerflader, bygget ved siden af en live-forhåndsvisning.
+- **Studio** — Billeder og video på et uendeligt lærred. Generér, placér, omarrangér og bliv ved med at forfine det, der allerede er der.
 
-- **Glas, der rent faktisk er glas** — svævende flader kører en lille renderingsmotor, ikke et
-  blurfilter. Den bager et normal map til kanten og tegner spekulære highlights ud fra det, og
-  forskyder det, der ligger bag fladen, så kanterne bryder lyset. Kontroller som kontakten og
-  skyderen går et skridt videre og løser Snells brydningslov med et brydningsindeks og en tykkelse,
-  så håndtaget bøjer sporet under sig. Det kan en CSS-frost ikke, og forskellen ses på hver eneste kant.
-- **Squircle-hjørner** — paneler bruger en superellipse i stedet for en cirkelbue, så kurven glider
-  ind i den lige kant uden den flade overgang, man får med `border-radius`.
-- **To temaer, begge gennemtænkte** — lys og mørk er bygget på én betontonet palet med et svagt
-  køligt skær, afstemt så intet skærer i øjnene i nogen af retningerne. Enhver flade er et token, så
-  hele appen bevæger sig samlet i stedet for at glide fra hinanden skærm for skærm.
-- **Bevidst tilbageholdenhed** — ingen emoji noget sted i produktet, ingen udråbstegn, ingen
-  heppekor-tone. Hvert panel har én enkelt flade; adskillelse kommer fra kantlys og skygge frem for
-  kasser tegnet inde i kasser.
-- **Sømløst vindue** — en 32px titelbjælke i Windows 11-formatet, der deler baggrund med appen, så
-  rammen ikke opleves som en separat stribe over indholdet.
-- **Mobil er et andet layout, ikke et mindre** — bundark, kontroller i fuld bredde og et
-  touch-tilpasset klikområde, afgjort af enheden frem for vinduets bredde.
+Tilstandene deler indstillinger, modeller og forbundne værktøjer. Et skift afbryder aldrig arbejde, der kører i en anden tilstand.
 
-## Generering, med rigtige modeller
+<!-- shots:modes -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
+    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
+    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+  </picture>
+</p>
+<!-- /shots:modes -->
 
-Studio er ikke ét enkelt billed-endpoint. Den vælger fra et katalog for hver opgave og fortæller dig, hvilken model den brugte, og hvorfor.
+## Virker med de abonnementer, du har
 
-- **Video** — Veo 3.1 og Veo 3.0 (plus deres fast-varianter), Sora 2 og Sora 2 Pro, Grok Imagine Video, Gemini Omni Flash
-- **Billede** — GPT Image 2 og 1.5, Gemini 3 Pro Image, Gemini 3.1 Flash Image (og Flash Lite), Grok Imagine Image
-- **Video ind, video ud** — giv den et eksisterende klip som input, ikke kun en prompt
-- **Den tjekker selv sit eget arbejde** — trækker billeder ud af det, den har genereret, ser på dem og afgør, om der skal genforsøges
-- **Længde, billedformat og kvalitet er dine valg** — bad du om 30 sekunder, er det 30 sekunder, der bliver bygget, i det format du bad om
+| Du har | ULTRAI forbinder via |
+| :--- | :--- |
+| Claude Pro / Max | Claude Code på din pc |
+| ChatGPT Plus / Pro | Login med ChatGPT |
+| Google AI-abonnement | Antigravity CLI på din pc |
+| GitHub Copilot | Login med GitHub |
+| SuperGrok / X Premium+ | Login med xAI |
+| API-nøgler | Anthropic, OpenAI, Google og andre, eller enhver OpenAI-kompatibel server |
 
-Hvilke modeller du kan nå, afhænger af de udbyderkonti, du forbinder (Vertex AI, OpenAI, xAI).
+Forbind flere, og vælg model til hver besked.
 
-## ULTRA-tilstand — mange agenter, én opgave
+## Mere end et chatvindue
 
-Til arbejde, der er for stort til én kontekst. ULTRA bryder opgaven ned i tasks, kører dem på tværs af agenter fase for fase, og lader resultaterne **verificere uafhængigt, før de flettes sammen** — en kritiker og modstridende kontroller, ikke den samme agent der bedømmer sit eget arbejde. Du følger kørslen og kan gribe ind når som helst. Model og ræsoneringsindsats sættes pr. rolle, så en billig worker og en dyr verifikator bevidst kan være forskellige udbydere.
+- **Planlagt arbejde** — Sig »alle hverdage kl. 9«, så bliver det til et rigtigt job, der er knyttet til samtalen. Når tidspunktet kommer, dukker opgaven op i samme samtale, og arbejdet går i gang.
+- **Mål** — Sæt et mål, så bliver hver runde bedømt af en uafhængig evaluering. Assistenten kan ikke selv erklære sig færdig.
+- **Dybdegående research** — Planlægger spørgsmålet, søger og læser parallelt og skriver en rapport med kildehenvisninger, som du gemmer som en fil.
+- **ULTRA** — Til arbejde, der forgrener sig i et kodeprojekt: en planlægger, parallelle arbejdere på de modeller, du tildeler, verifikation og til sidst en sammenfletning.
+- **Sessioner, der taler sammen** — En session kan give arbejde videre til en anden, uanset tilstand. En chat kan sende en opgave til et kodeprojekt eller ud på et lærred i Studio.
+- **Din telefon** — Slå serveren til, og åbn den samme app i telefonens browser. De samme samtaler, i realtid begge steder.
+- **Din egen Chrome** — Med browserudvidelsen arbejder assistenten i din rigtige Chrome, i sin egen fanegruppe.
+- **Hukommelse, du kan læse** — Hukommelsen er markdown på din disk. Hver linje kan læses, redigeres eller slettes under Indstillinger.
 
-## Den holder sine aftaler
+## Tilpas det selv
 
-Sig "hver hverdag kl. 9" eller "om to timer", og det bliver til en rigtig opgave, ikke en note. Når tiden er inde, ankommer opgaven som en tur i den samtale, og AI'en går i gang med den.
+Agenter, skills og afsnittene i systemprompten er almindelige markdown-filer under `~/.ultrai`. Redigér dem under Indstillinger eller i din egen editor; de indbyggede kan til enhver tid gendannes. MCP-servere kan knyttes til én chat, ét projekt eller det hele.
 
-- En kalender og en liste viser alt, hvad der er registreret; den næste kørsel ligger nederst i sidebjælken
-- Var appen lukket, da noget skulle køre? Den regner ud, hvad den gik glip af, og samler det i én indhentningskørsel
-- `/loop` gentager en opgave så mange runder, som du angiver
+## Privatliv
 
-## Mål, som AI'en ikke selv kan erklære færdige
+Samtaler og indstillinger gemmes på din computer. Der er ingen ULTRAI-konto, ingen ULTRAI-server og ingen telemetri.
 
-Sæt et mål for en samtale, og en uafhængig evaluering afgør, om det er fuldført. Den agent, der udfører arbejdet, bestemmer ikke selv, hvornår det er færdigt.
+## Bygget med
 
-## Research, der graver, og spørgsmål før arbejdet
+Tauri 2 og SolidJS med en Rust-backend, der leveres som én samlet binærfil.
 
-**Deep research** lægger vinklerne først og søger og læser derefter parallelt på tværs af sub-agenter og henviser til det, den finder. Almindelig søgning er også usædvanligt streng: modellen er instrueret i at søge frem for at gætte, i at bruge dagens dato i stedet for et årstal hængt fast fra træningen, og i at verificere nutidige påstande, før den svarer. Resultater præsenteres afbalanceret, med kilder angivet direkte i teksten.
+<a name="languages"></a>
 
-**Deep interview** — når en forespørgsel er underspecificeret, gør den samtalen til et struktureret interview og fastlægger, hvad du egentlig vil have, før noget arbejde går i gang.
+## Sprog
 
-## Arbejde, der kører, mens du gør noget andet
-
-Lange opgaver holder ikke vinduet som gidsel.
-
-- **Baggrundskørsler** — overdrag en opgave, og den kører isoleret, enten som en fork af samtalen
-  eller som en sub-agent, og kan bede om flere tilladelser undervejs, hvis den støder på en mur.
-- **En live-monitor** — en bjælke i bunden viser alt, hvad der er i gang på én gang: dine egne
-  baggrundsopgaver, dem startet andre steder, kørende sub-agent-kald, ULTRA-kørsler og enhver
-  shell-kommando, der har kørt et stykke tid. Klik ind på den, du vil følge.
-- **Fork en samtale** — forgren fra et hvilket som helst punkt for at prøve noget uden at miste
-  originalen, og hop mellem grene fra beskedindekset.
-
-## Overdragelse mellem tilstande
-
-Arbejde sidder ikke fast i den tilstand, det startede i. Design overdrager færdige skærme til Code
-som rigtige filer på disken. Code-sessioner sender spørgsmål og resultater til hinanden. Studio
-placerer det, en agent har produceret, direkte på lærredet. Hver overdragelse flytter faktiske filer
-eller faktiske ture, ikke en kopieret tekstblok.
-
-## Et arbejdsrum, AI'en kan bruge uden at røre dine filer
-
-Chat-tilstand får sit eget scratch-space på disken. AI'en kan skrive, læse, køre og revidere ting der
-frit — udkast, scripts, mellemliggende filer — uden at spørge om tilladelse ved hvert skridt og uden
-at række ind i dine mapper. Du behøver aldrig tænke på, hvor det ligger; du får bare resultatet, og
-dine egne mapper forbliver urørte, medmindre du selv peger på dem.
-
-## Sessioner, der taler sammen
-
-I Code-tilstand kan én session sende et spørgsmål eller et resultat videre til en anden — den, der arbejder på backend, kan spørge den, der kender frontend. Beskeder ankommer som en rigtig tur i den anden samtale. Du åbner kanalen; intet forbinder sig selv.
-
-## Din telefon er en ekstra skærm
-
-Tænd serveren, og åbn ULTRAI fra en telefonbrowser på samme netværk. Mobil-layoutet er bygget til touch — bundark og kontroller i fuld bredde — ikke en formindsket desktop. Samtaler, modeller og indstillinger deles, så du fortsætter præcis, hvor du slap.
-
-## Gør den til din egen
-
-Alt nedenfor er en almindelig fil på din disk, som du kan læse, redigere og versionere.
-
-- **Agenter** — `~/.ultrai/agents/*.md`. Frontmatter afgør alt: hvilke tilstande den optræder i, hvilke værktøjer den må bruge, hvilke promptafsnit den får, hvilke funktioner (research, mål, interview) den har adgang til. Rediger fra Indstillinger, og indbyggede agenter kan til enhver tid gendannes til deres oprindelige form.
-- **Skills** — `~/.ultrai/skills/*/SKILL.md`. Genbrugelige instruktioner, som modellen kan trække ind, eller som du selv kan kalde som en slash-kommando. Slå hver enkelt til eller fra.
-- **Promptmoduler** — systemprompten samles fra et katalog, og hver agents frontmatter vælger, hvilke afsnit den får. Erklærer du intet, er agentens prompt byte-identisk med standarden; tilvælg for at ændre måden, den tænker på. Hver tilstand leverer sin egen prompt, bygget til netop den slags arbejde, i stedet for én prompt bøjet til at passe til alt.
-- **MCP-servere** — deklareres i `ultrai.jsonc`. Lokale eller eksterne, med godkendelse hvor nødvendigt, kan slås til pr. server.
-- **Hukommelse** — opbevares i tre kategorier (om dig, emner, områder), hvor resuméer indsprøjtes, og detaljer hentes ved behov, med en periodisk oprydning, der samler dubletter og modsigelser. Kun i Chat-tilstand, og du kan se og slette hver eneste post fra Indstillinger.
-- **Udbydere** — Anthropic, OpenAI, Google, Google Vertex, xAI, OpenRouter og brugerdefinerede endpoints, med dine egne nøgler.
-
-## Dine data bliver på din pc
-
-Samtaler og indstillinger gemmes **kun på din egen maskine**. Der findes ingen ULTRAI-server — dine samtaler går kun til den AI-udbyder, du selv har forbundet, med din egen nøgle.
-
-Der indsamles intet, og der er ingen telemetri.
-
-## Kom hurtigt i gang
-
-1. **Forbind en udbyder** — tilføj din API-nøgle under Indstillinger → Udbydere.
-2. **Vælg en model** — model og ræsoneringsindsats findes til højre for inputfeltet.
-3. **Vælg en tilstand** — fanerne øverst i sidebjælken.
-4. **Gå i gang** — åbn en mappe i Code-tilstand; i de andre tilstande skal du bare begynde at skrive.
-5. **Overdrag en opgave** — sig "opsummer min dag hver aften", og den tager over af sig selv.
-
-## Teknologistak
-
-En native Windows-app bygget på Tauri 2. Brugerfladen er SolidJS; backenden kører som en enkelt binær fil, der leveres sammen med appen.
-
-## Feedback
-
-Fejl og funktionsønsker sendes til [Issues](https://github.com/UltraK18/ULTRAI/issues).
+[English](./README.md) · [한국어](./README.ko.md) · [日本語](./README.ja.md) · [中文(简体)](./README.zh.md) · [中文(繁體)](./README.zht.md) · [Deutsch](./README.de.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Português (Brasil)](./README.br.md) · [Русский](./README.ru.md) · [Polski](./README.pl.md) · [Türkçe](./README.tr.md) · [العربية](./README.ar.md) · [ไทย](./README.th.md) · [Dansk](./README.da.md) · [Norsk](./README.no.md) · [Bosanski](./README.bs.md)
 
 ## Licens
 
-ULTRAI er freeware. Gratis til privat og kommerciel brug. Kildekoden er ikke offentligt tilgængelig.
+ULTRAI er freeware og gratis til både privat og erhvervsmæssig brug. Kildekoden er ikke offentliggjort; dette repository distribuerer kun udgivelser.
 
-ULTRAI begyndte som en fork af [opencode](https://github.com/sst/opencode) og er siden blevet
-genopbygget langt ud over det, men indeholder stadig opencode-kode, som er MIT-licenseret —
-Copyright (c) 2025 opencode. MIT-licensen er gengivet i fuld ordlyd i de meddelelser, der følger med
-appen.
+ULTRAI begyndte som en fork af [opencode](https://github.com/sst/opencode) og er siden bygget om langt ud over udgangspunktet, men indeholder stadig kode fra opencode, som er MIT-licenseret — Copyright (c) 2025 opencode. MIT-licensen er gengivet i sin helhed i de licensoplysninger, der følger med appen.
