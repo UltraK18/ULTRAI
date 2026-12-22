@@ -12,7 +12,7 @@
 [Download](https://github.com/UltraK18/ULTRAI/releases) · [Issues](https://github.com/UltraK18/ULTRAI/issues) · [Languages](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ The app and your conversations stay on your computer. Requests go straight to th
 | Windows 10 / 11 (x64) | `.msi` | Updates itself in place |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | The app tells you when a new build is out |
 | macOS (Apple silicon · Intel) | `.dmg` | Not notarized — on first launch, allow it under Privacy & Security › Open Anyway |
+| Android 11 or later | `.apk` | Continues the ULTRAI on your computer — scan the QR code behind the phone button at the bottom of the sidebar |
 
-Get it from **[Releases](https://github.com/UltraK18/ULTRAI/releases)**. Windows is built for every release; Linux and macOS builds come with the larger ones, so pick the newest release that lists a package for your system.
+Get it from **[Releases](https://github.com/UltraK18/ULTRAI/releases)**. Windows and Android are built for every release; Linux and macOS builds come with the larger ones, so pick the newest release that lists a package for your system.
 
-## Four modes
+## Four tabs
 
 - **Chat** — Conversation with any connected model. Every chat has its own working folder, so the assistant can write and run things without touching your files. Projects, memory and deep research live here.
 - **Code** — Work in a real project folder. The assistant reads and edits the actual files, and you review what changed.
 - **Design** — Pages and interfaces, built next to a live preview.
-- **Studio** — Images and video on an infinite canvas. Generate, place, rearrange, and keep refining what is already there.
+- **Studio** — Images and video on an infinite canvas. Generate, place, edit in layers, and open up to four canvases side by side.
 
-The modes share settings, models and connected tools. Switching never interrupts work running in another mode.
+The tabs share settings, models and connected tools. Switching never interrupts work running in another tab.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ The modes share settings, models and connected tools. Switching never interrupts
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -82,8 +83,11 @@ Connect several and pick the model per message.
 - **Goals** — Set a goal and an independent evaluation judges each turn. The assistant cannot declare itself done.
 - **Deep research** — Plans the question, searches and reads in parallel, and writes a cited report you keep as a file.
 - **ULTRA** — For work that fans out in a code project: a planner, parallel workers on the models you assign, verification, then a merge.
-- **Sessions that talk** — A session can hand work to another, in any mode. A chat can send a job to a code project or onto a studio canvas.
-- **Your phone** — Turn on the server and open the same app in a phone browser. The same conversations, live in both places.
+- **Your phone** — The Android app opens the ULTRAI on your computer: the same chats, live in both places, with the phone's microphone, camera and notifications. Other phones can use the browser. Your computer has to be on, and away from home both devices need a private network such as Tailscale.
+- **Voice** — Dictate instead of typing, have answers read aloud, or talk it through on a call. Uses a Gemini API key.
+- **Chats that hand over work** — A chat can pass a job to another one in any tab, such as a code project or a studio canvas.
+- **Try another way** — Fork a chat from any answer and take it somewhere else; the original stays as it was.
+- **Your other apps** — Connect services such as Notion, Airtable, Linear and Atlassian by signing in.
 - **Your own Chrome** — With the browser extension the assistant works in your real Chrome, inside a tab group of its own.
 - **Memory you can read** — Memory is markdown on your disk. Every line can be read, edited or deleted in Settings.
 

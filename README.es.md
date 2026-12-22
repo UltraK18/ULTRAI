@@ -12,7 +12,7 @@
 [Descargar](https://github.com/UltraK18/ULTRAI/releases) · [Incidencias](https://github.com/UltraK18/ULTRAI/issues) · [Idiomas](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ La aplicación y tus conversaciones se quedan en tu equipo. Las solicitudes van 
 | Windows 10 / 11 (x64) | `.msi` | Se actualiza automáticamente |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | La aplicación te avisa cuando sale una nueva versión |
 | macOS (Apple silicon · Intel) | `.dmg` | Sin notarizar — al abrirla por primera vez, autorízala en Privacidad y seguridad › Abrir igualmente |
+| Android 11 o posterior | `.apk` | Para seguir en el teléfono con el ULTRAI de tu equipo, haz clic en el botón del teléfono, al final de la barra lateral, y escanea el código QR |
 
-Disponible en **[Versiones](https://github.com/UltraK18/ULTRAI/releases)**. Todas las versiones incluyen la compilación para Windows; las compilaciones para Linux y macOS llegan con las más importantes, así que elige la versión más reciente que incluya un paquete para tu sistema.
+Disponible en **[Versiones](https://github.com/UltraK18/ULTRAI/releases)**. Todas las versiones incluyen compilaciones para Windows y Android; las de Linux y macOS llegan con las más importantes, así que elige la versión más reciente que incluya un paquete para tu sistema.
 
-## Cuatro modos
+## Cuatro pestañas
 
-- **Chat** — Conversación con cualquier modelo conectado. Cada chat tiene su propia carpeta de trabajo, así que el asistente puede escribir y ejecutar lo que necesite sin tocar tus archivos. Aquí viven los proyectos, la memoria y la investigación profunda.
+- **Chat** — Conversación con cualquier modelo conectado. Cada chat tiene su propia carpeta de trabajo, así que el asistente puede escribir y ejecutar lo que necesite sin tocar tus archivos. Aquí están los proyectos, la memoria y la investigación profunda.
 - **Code** — Trabajo en una carpeta de proyecto real. El asistente lee y edita los propios archivos, y tú revisas los cambios.
 - **Design** — Páginas e interfaces, creadas junto a una vista previa en vivo.
-- **Studio** — Imágenes y video en un lienzo infinito. Generar, colocar, reorganizar y seguir puliendo lo que ya está ahí.
+- **Studio** — Imágenes y video en un lienzo infinito. Generar, colocar, editar por capas y abrir hasta cuatro lienzos uno al lado del otro.
 
-Los modos comparten la configuración, los modelos y las herramientas conectadas. Cambiar de modo nunca interrumpe el trabajo que se está ejecutando en otro.
+Las pestañas comparten la configuración, los modelos y las herramientas conectadas. Cambiar de pestaña nunca interrumpe el trabajo que se está ejecutando en otra.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Los modos comparten la configuración, los modelos y las herramientas conectadas
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -80,10 +81,13 @@ Conecta varias y elige el modelo en cada mensaje.
 
 - **Tareas programadas** — Di «de lunes a viernes a las 9» y se convierte en un trabajo programado real, vinculado a esa conversación. Cuando llega la hora, la tarea aparece allí y empieza el trabajo.
 - **Objetivos** — Fija un objetivo y una evaluación independiente juzga cada turno. El asistente no puede dar por terminado su trabajo por su cuenta.
-- **Investigación profunda** — Planifica la pregunta, busca y lee en paralelo, y redacta un informe con citas que guardas como archivo.
-- **ULTRA** — Para el trabajo que se ramifica dentro de un proyecto de código: un planificador, trabajadores en paralelo con los modelos que asignes, verificación y, por último, una fusión.
-- **Sesiones que se comunican** — Una sesión puede pasarle trabajo a otra, en cualquier modo. Un chat puede enviar una tarea a un proyecto de código o a un lienzo de Studio.
-- **Tu teléfono** — Activa el servidor y abre la misma aplicación en el navegador del teléfono. Las mismas conversaciones, en vivo en ambos lados.
+- **Investigación profunda** — Traza un plan, busca y lee en paralelo, y redacta un informe con citas que guardas como archivo.
+- **ULTRA** — Para el trabajo que se ramifica dentro de un proyecto de código: un planificador, agentes en paralelo con los modelos que asignes, verificación y, por último, una fusión.
+- **Tu teléfono** — La aplicación para Android abre el ULTRAI de tu equipo: los mismos chats, en vivo en ambos lados, con el micrófono, la cámara y las notificaciones del teléfono. En otros teléfonos puedes usar el navegador. Tu equipo tiene que estar encendido y, fuera de casa, los dos dispositivos necesitan una red privada como Tailscale.
+- **Voz** — Dicta en lugar de escribir, escucha las respuestas en voz alta o habla con el asistente como en una llamada. Necesitas una clave de API de Gemini.
+- **Chats que se pasan el trabajo** — Un chat puede pasarle una tarea a otro de cualquier pestaña, por ejemplo a un proyecto de código o a un lienzo de Studio.
+- **Probar otro camino** — Bifurca un chat desde cualquier respuesta y llévalo por otro lado; el original se queda como estaba.
+- **Tus otras aplicaciones** — Conecta servicios como Notion, Airtable, Linear y Atlassian con solo iniciar sesión.
 - **Tu propio Chrome** — Con la extensión del navegador, el asistente trabaja en tu Chrome real, dentro de su propio grupo de pestañas.
 - **Memoria que puedes leer** — La memoria es Markdown guardado en tu disco. Cada línea se puede leer, editar o eliminar en Configuración.
 

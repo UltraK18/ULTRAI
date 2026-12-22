@@ -12,7 +12,7 @@
 [下载](https://github.com/UltraK18/ULTRAI/releases) · [问题反馈](https://github.com/UltraK18/ULTRAI/issues) · [语言](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -31,26 +31,27 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
 
 | 系统 | 安装包 | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | 可自行原地更新 |
+| Windows 10 / 11 (x64) | `.msi` | 可在应用内直接更新 |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | 有新版本时应用会提醒你 |
 | macOS (Apple 芯片 · Intel) | `.dmg` | 未经 Apple 公证，首次启动会被 macOS 阻止——请在“隐私与安全性 › 仍要打开”中允许 |
+| Android 11 及以上 | `.apk` | 在手机上接着使用电脑上的 ULTRAI——点侧边栏最下方的手机按钮，扫描二维码即可 |
 
-请从 **[发布页面](https://github.com/UltraK18/ULTRAI/releases)** 下载。每次发布都会构建 Windows 版；Linux 和 macOS 版只随较大的版本一起发布，因此请选择列出了你所用系统安装包的最新版本。
+请从 **[发布页面](https://github.com/UltraK18/ULTRAI/releases)** 下载。每次发布都有 Windows 版和 Android 版；Linux 和 macOS 版只随较大的版本一起发布，因此请选择列出了你所用系统安装包的最新版本。
 
-## 四种模式
+## 四个标签页
 
 - **对话** — 与任意已连接的模型交谈。每个对话都有独立的工作文件夹，助手可以在其中写入和运行内容，不会碰到你的文件。项目、记忆和深度研究也都在这里。
 - **代码** — 在真实的项目文件夹中工作。助手读取并修改实际的文件，改动由你来审阅。
 - **设计** — 在实时预览旁构建页面和界面。
-- **工作室** — 在无限画布上处理图像和视频。生成、摆放、重新排列，并不断打磨已有的内容。
+- **工作室** — 在无限画布上处理图像和视频。生成、摆放、分图层编辑，最多可以并排打开四个画布。
 
-各模式共享设置、模型和已连接的工具。切换模式不会打断其他模式中正在运行的工作。
+各标签页共享设置、模型和已连接的工具。切换标签页不会打断其他标签页中正在运行的工作。
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -80,10 +81,13 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
 
 - **定时任务** — 说一句“每个工作日 9 点”，它就会成为绑定在这个对话上的真实任务。时间一到，任务会出现在同一个对话里，工作随即开始。
 - **目标** — 设定目标后，由独立的评估来判断每一轮。助手不能自行宣布完成。
-- **深度研究** — 规划问题，并行搜索和阅读，写出带引用的报告，并以文件形式保存。
-- **ULTRA** — 适用于在代码项目中需要分头推进的工作：规划者、使用你指定模型并行工作的执行者、验证，最后合并。
-- **会话互通** — 一个会话可以把工作交给另一个会话，不限模式。在对话模式中，也可以把任务交给代码项目，或送到工作室的画布上。
-- **你的手机** — 开启服务器后，在手机浏览器中打开同一个应用。同样的对话，两边实时同步。
+- **深度研究** — 先拟定研究计划，再并行搜索和阅读，写出带引用的报告，并以文件形式保存。
+- **ULTRA** — 适用于在代码项目中需要分头推进的工作：先由规划者制定计划，再由执行者用你指定的模型并行工作，验证之后合并。
+- **你的手机** — Android 应用打开的就是你电脑上的 ULTRAI：同样的对话，两边实时同步，还能使用手机的麦克风、摄像头和通知。其他手机可以用浏览器打开。电脑需要保持开机；出门在外时，两台设备都要连上 Tailscale 这样的私有网络。
+- **语音** — 可以用说话代替打字，听助手朗读回答，也可以像打电话一样直接聊。需要 Gemini API 密钥。
+- **对话之间交接工作** — 一个对话可以把任务交给任意标签页中的另一个对话，比如某个代码项目，或工作室的画布。
+- **换个方向试试** — 从任意一条回答分叉出新的对话，往别的方向继续；原来的对话保持不变。
+- **你常用的其他应用** — 登录即可连接 Notion、Airtable、Linear、Atlassian 等服务。
 - **你自己的 Chrome** — 借助浏览器扩展，助手在你平时使用的 Chrome 中、在它专属的标签页组里工作。
 - **看得见的记忆** — 记忆就是你磁盘上的 Markdown 文件。每一行都可以在设置中查看、编辑或删除。
 

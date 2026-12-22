@@ -12,7 +12,7 @@
 [Download](https://github.com/UltraK18/ULTRAI/releases) · [Fejlrapporter](https://github.com/UltraK18/ULTRAI/issues) · [Sprog](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -31,26 +31,27 @@ Appen og dine samtaler bliver på din computer. Forespørgsler går direkte til 
 
 | System | Pakke | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Opdaterer sig selv direkte |
+| Windows 10 / 11 (x64) | `.msi` | Opdaterer sig selv |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Appen giver besked, når en ny version er ude |
 | macOS (Apple silicon · Intel) | `.dmg` | Ikke notariseret af Apple — ved første start skal du tillade den under Anonymitet & sikkerhed › Åbn alligevel |
+| Android 11 eller nyere | `.apk` | Fortsæt på telefonen med det, du er i gang med i ULTRAI på computeren — klik på telefonknappen nederst i sidebjælken, og scan QR-koden |
 
-Hent den under **[Udgivelser](https://github.com/UltraK18/ULTRAI/releases)**. Windows-versionen bygges til hver udgivelse; Linux- og macOS-versioner følger med de større udgivelser, så vælg den nyeste udgivelse, der har en pakke til dit system.
+Hent den under **[Udgivelser](https://github.com/UltraK18/ULTRAI/releases)**. Windows- og Android-versionerne bygges til hver udgivelse; Linux- og macOS-versioner følger med de større udgivelser, så vælg den nyeste udgivelse, der har en pakke til dit system.
 
-## Fire tilstande
+## Fire faner
 
 - **Chat** — Samtaler med enhver forbundet model. Hver chat har sin egen arbejdsmappe, så assistenten kan skrive og køre ting uden at røre dine filer. Projekter, hukommelse og dybdegående research findes her.
 - **Code** — Arbejd i en rigtig projektmappe. Assistenten læser og redigerer de faktiske filer, og du gennemgår, hvad der er ændret.
 - **Design** — Sider og brugerflader, bygget ved siden af en live-forhåndsvisning.
-- **Studio** — Billeder og video på et uendeligt lærred. Generér, placér, omarrangér og bliv ved med at forfine det, der allerede er der.
+- **Studio** — Billeder og video på et uendeligt lærred. Generér, placér, redigér i lag og åbn op til fire lærreder side om side.
 
-Tilstandene deler indstillinger, modeller og forbundne værktøjer. Et skift afbryder aldrig arbejde, der kører i en anden tilstand.
+Fanerne deler indstillinger, modeller og forbundne værktøjer. Et skift afbryder aldrig arbejde, der kører i en anden fane.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Tilstandene deler indstillinger, modeller og forbundne værktøjer. Et skift afb
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -80,10 +81,13 @@ Forbind flere, og vælg model til hver besked.
 
 - **Planlagt arbejde** — Sig »alle hverdage kl. 9«, så bliver det til et rigtigt job, der er knyttet til samtalen. Når tidspunktet kommer, dukker opgaven op i samme samtale, og arbejdet går i gang.
 - **Mål** — Sæt et mål, så bliver hver runde bedømt af en uafhængig evaluering. Assistenten kan ikke selv erklære sig færdig.
-- **Dybdegående research** — Planlægger spørgsmålet, søger og læser parallelt og skriver en rapport med kildehenvisninger, som du gemmer som en fil.
-- **ULTRA** — Til arbejde, der forgrener sig i et kodeprojekt: en planlægger, parallelle arbejdere på de modeller, du tildeler, verifikation og til sidst en sammenfletning.
-- **Sessioner, der taler sammen** — En session kan give arbejde videre til en anden, uanset tilstand. En chat kan sende en opgave til et kodeprojekt eller ud på et lærred i Studio.
-- **Din telefon** — Slå serveren til, og åbn den samme app i telefonens browser. De samme samtaler, i realtid begge steder.
+- **Dybdegående research** — Lægger en plan, søger og læser parallelt og skriver en rapport med kildehenvisninger, som du gemmer som en fil.
+- **ULTRA** — Til arbejde, der forgrener sig i et kodeprojekt: en planlægger, parallelle agenter på de modeller, du tildeler, verifikation og til sidst en sammenfletning.
+- **Din telefon** — Android-appen åbner ULTRAI fra din computer: de samme chats, i realtid begge steder, med telefonens mikrofon, kamera og notifikationer. På andre telefoner kan du bruge browseren. Computeren skal være tændt, og når du ikke er hjemme, skal begge enheder være på et privat netværk som Tailscale.
+- **Tale** — Diktér i stedet for at skrive, få svarene læst højt, eller tal tingene igennem som i et telefonopkald. Kræver en API-nøgle til Gemini.
+- **Chats, der giver arbejde videre** — En chat kan give en opgave videre til en anden i en hvilken som helst fane, for eksempel et kodeprojekt eller et lærred i Studio.
+- **Prøv en anden vej** — Forgren en chat fra et hvilket som helst svar, og gå i en anden retning; originalen bliver, som den var.
+- **Dine andre apps** — Forbind tjenester som Notion, Airtable, Linear og Atlassian ved at logge ind.
 - **Din egen Chrome** — Med browserudvidelsen arbejder assistenten i din rigtige Chrome, i sin egen fanegruppe.
 - **Hukommelse, du kan læse** — Hukommelsen er markdown på din disk. Hver linje kan læses, redigeres eller slettes under Indstillinger.
 

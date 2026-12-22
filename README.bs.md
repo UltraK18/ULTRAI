@@ -12,7 +12,7 @@
 [Preuzmi](https://github.com/UltraK18/ULTRAI/releases) · [Prijave problema](https://github.com/UltraK18/ULTRAI/issues) · [Jezici](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ Aplikacija i vaši razgovori ostaju na vašem računaru. Zahtjevi idu direktno p
 | Windows 10 / 11 (x64) | `.msi` | Sama se ažurira |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Aplikacija javlja kad izađe nova verzija |
 | macOS (Apple silicon · Intel) | `.dmg` | Apple nije notarizovao paket — pri prvom pokretanju dozvolite otvaranje u Privacy & Security › Open Anyway (Privatnost i sigurnost › Ipak otvori) |
+| Android 11 ili noviji | `.apk` | Nastavite na telefonu ono što radite u ULTRAI-ju na računaru — kliknite na dugme s telefonom na dnu bočne trake i skenirajte QR kod |
 
-Aplikaciju preuzmite sa stranice **[Izdanja](https://github.com/UltraK18/ULTRAI/releases)**. Paket za Windows pravi se za svako izdanje, a paketi za Linux i macOS dolaze uz veća izdanja, pa odaberite najnovije izdanje koje sadrži paket za vaš sistem.
+Aplikaciju preuzmite sa stranice **[Izdanja](https://github.com/UltraK18/ULTRAI/releases)**. Paketi za Windows i Android prave se za svako izdanje, a paketi za Linux i macOS dolaze uz veća izdanja, pa odaberite najnovije izdanje koje sadrži paket za vaš sistem.
 
-## Četiri režima
+## Četiri kartice
 
 - **Chat** — Razgovor s bilo kojim povezanim modelom. Svaki razgovor ima svoj radni folder, pa asistent može pisati i pokretati stvari bez diranja vaših datoteka. Ovdje su projekti, memorija i dubinsko istraživanje.
 - **Code** — Rad u stvarnom folderu projekta. Asistent čita i uređuje prave datoteke, a vi pregledate šta se promijenilo.
 - **Design** — Stranice i interfejsi koji nastaju uz pregled uživo.
-- **Studio** — Slike i video na beskonačnom platnu. Generišite, postavljajte, premještajte i nastavite dotjerivati ono što je već tu.
+- **Studio** — Slike i video na beskonačnom platnu. Generišite, postavljajte, uređujte u slojevima i otvorite do četiri platna jedno pored drugog.
 
-Režimi dijele postavke, modele i povezane alate. Prebacivanje nikad ne prekida posao koji teče u drugom režimu.
+Kartice dijele postavke, modele i povezane alate. Prebacivanje nikad ne prekida posao koji teče u drugoj kartici.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Režimi dijele postavke, modele i povezane alate. Prebacivanje nikad ne prekida 
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -82,8 +83,11 @@ Povežite više njih i birajte model za svaku poruku.
 - **Ciljevi** — Postavite cilj, a nezavisna procjena ocjenjuje svaki korak. Asistent ne može sam proglasiti da je završio.
 - **Dubinsko istraživanje** — Razrađuje plan za pitanje, paralelno pretražuje i čita, a zatim piše izvještaj s navedenim izvorima, koji ostaje kod vas kao datoteka.
 - **ULTRA** — Za posao koji se u projektu s kodom grana na više strana: planer, paralelni izvršioci na modelima koje dodijelite, provjera, pa spajanje.
-- **Sesije koje razgovaraju** — Jedna sesija može predati posao drugoj, u bilo kojem režimu. Razgovor može poslati zadatak u projekat s kodom ili na studio platno.
-- **Vaš telefon** — Uključite server i otvorite istu aplikaciju u pretraživaču na telefonu. Isti razgovori, uživo na oba mjesta.
+- **Vaš telefon** — Android aplikacija otvara ULTRAI s vašeg računara: isti razgovori, uživo na oba mjesta, uz mikrofon, kameru i obavijesti telefona. Na drugim telefonima možete koristiti pretraživač. Računar mora biti uključen, a van kuće je za oba uređaja potrebna privatna mreža kao što je Tailscale.
+- **Glas** — Diktirajte umjesto da kucate, slušajte odgovore pročitane naglas ili razgovarajte kao preko telefona. Potreban je Gemini API ključ.
+- **Razgovori koji predaju posao** — Razgovor može predati zadatak drugom razgovoru u bilo kojoj kartici, na primjer projektu s kodom ili studio platnu.
+- **Probajte drugačije** — Od bilo kojeg odgovora napravite novu granu razgovora i nastavite u drugom smjeru; original ostaje kakav je bio.
+- **Vaše druge aplikacije** — Povežite servise kao što su Notion, Airtable, Linear i Atlassian prijavom na svoj račun.
 - **Vaš vlastiti Chrome** — Uz proširenje za pretraživač asistent radi u vašem pravom Chrome pretraživaču, u vlastitoj grupi kartica.
 - **Memorija koju možete pročitati** — Memorija je markdown na vašem disku. Svaki red možete pročitati, izmijeniti ili obrisati u postavkama.
 

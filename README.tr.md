@@ -12,7 +12,7 @@
 [İndir](https://github.com/UltraK18/ULTRAI/releases) · [Sorunlar](https://github.com/UltraK18/ULTRAI/issues) · [Diller](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ Uygulama ve sohbetleriniz bilgisayarınızda kalır. İstekler doğrudan bağlad
 | Windows 10 / 11 (x64) | `.msi` | Kendi kendini günceller |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Yeni bir sürüm çıktığında uygulama haber verir |
 | macOS (Apple silicon · Intel) | `.dmg` | Apple tarafından notarize edilmedi — ilk açılışta Gizlilik ve Güvenlik › Yine de Aç ile izin verin |
+| Android 11 ve üzeri | `.apk` | Bilgisayarınızdaki ULTRAI’a telefondan devam edin — kenar çubuğunun en altındaki telefon düğmesine basıp QR kodunu okutun |
 
-**[Sürümler](https://github.com/UltraK18/ULTRAI/releases)** sayfasından indirin. Windows paketi her sürümde hazırlanır; Linux ve macOS paketleri daha büyük sürümlerle birlikte gelir, bu yüzden sisteminize ait paketi içeren en yeni sürümü seçin.
+**[Sürümler](https://github.com/UltraK18/ULTRAI/releases)** sayfasından indirin. Windows ve Android paketleri her sürümde hazırlanır; Linux ve macOS paketleri daha büyük sürümlerle birlikte gelir, bu yüzden sisteminize ait paketi içeren en yeni sürümü seçin.
 
-## Dört mod
+## Dört sekme
 
 - **Chat** — Bağladığınız herhangi bir modelle sohbet. Her sohbetin kendi çalışma klasörü vardır; böylece asistan sizin dosyalarınıza dokunmadan bir şeyler yazıp çalıştırabilir. Projeler, bellek ve derin araştırma burada yer alır.
 - **Code** — Gerçek bir proje klasöründe çalışma. Asistan asıl dosyaları okur ve düzenler, siz de nelerin değiştiğini incelersiniz.
 - **Design** — Canlı önizlemenin yanında oluşturulan sayfalar ve arayüzler.
-- **Studio** — Sonsuz bir tuvalde görseller ve videolar. Üretin, yerleştirin, yeniden düzenleyin ve zaten orada olanı geliştirmeye devam edin.
+- **Studio** — Sonsuz bir tuvalde görseller ve videolar. Üretin, yerleştirin, katmanlarla düzenleyin ve en fazla dört tuvali yan yana açın.
 
-Modlar ayarları, modelleri ve bağlı araçları ortak kullanır. Mod değiştirmek, başka bir modda süren işi asla kesintiye uğratmaz.
+Sekmeler ayarları, modelleri ve bağlı araçları ortak kullanır. Sekme değiştirmek, başka bir sekmede süren işi asla kesintiye uğratmaz.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Modlar ayarları, modelleri ve bağlı araçları ortak kullanır. Mod değişti
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -80,10 +81,13 @@ Birkaçını bağlayın ve modeli her mesaj için ayrı seçin.
 
 - **Zamanlanmış işler** — “Her hafta içi saat 9’da” deyin; bu, o sohbete bağlı gerçek bir göreve dönüşür. Zamanı geldiğinde görev aynı sohbete gelir ve iş başlar.
 - **Hedefler** — Bir hedef belirleyin; her adımı bağımsız bir değerlendirme denetler. Asistan işi bitirdiğini kendi başına ilan edemez.
-- **Derin araştırma** — Soruyu planlar, paralel olarak arar ve okur, ardından dosya olarak saklayacağınız, kaynakları belirtilmiş bir rapor yazar.
-- **ULTRA** — Bir kod projesinde birçok kola ayrılan işler için: bir planlayıcı, atadığınız modellerde paralel çalışan işçiler, doğrulama ve ardından birleştirme.
-- **Birbiriyle konuşan oturumlar** — Bir oturum, işi herhangi bir moddaki başka bir oturuma devredebilir. Bir sohbet, bir kod projesine ya da bir stüdyo tuvaline iş gönderebilir.
-- **Telefonunuz** — Sunucuyu etkinleştirin ve aynı uygulamayı telefonunuzun tarayıcısında açın. Aynı sohbetler, iki yerde de canlı.
+- **Derin araştırma** — Bir plan hazırlar, paralel olarak arar ve okur, ardından dosya olarak saklayacağınız, kaynakları belirtilmiş bir rapor yazar.
+- **ULTRA** — Bir kod projesinde birçok kola ayrılan işler için: bir planlayıcı, atadığınız modellerle paralel çalışan ajanlar, doğrulama ve ardından birleştirme.
+- **Telefonunuz** — Android uygulaması, bilgisayarınızdaki ULTRAI’ı açar: aynı sohbetler iki yerde de canlı sürer; telefonun mikrofonunu, kamerasını ve bildirimlerini de kullanabilirsiniz. Diğer telefonlarda tarayıcı yeterlidir. Bilgisayarınız açık olmalı; ev dışındayken iki cihaz da Tailscale gibi özel bir ağa bağlı olmalıdır.
+- **Ses** — Yazmak yerine dikte edin, yanıtları sesli dinleyin ya da telefonda konuşur gibi sohbet edin. Gemini API anahtarı gerekir.
+- **İş devreden sohbetler** — Bir sohbet, herhangi bir sekmedeki başka bir sohbete iş devredebilir; örneğin bir kod projesine ya da bir stüdyo tuvaline.
+- **Başka bir yol deneyin** — Sohbeti istediğiniz yanıttan dallandırıp başka bir yöne götürün; asıl sohbet olduğu gibi kalır.
+- **Diğer uygulamalarınız** — Notion, Airtable, Linear ve Atlassian gibi hizmetleri hesabınıza giriş yaparak bağlayın.
 - **Kendi Chrome’unuz** — Tarayıcı eklentisi sayesinde asistan gerçek Chrome’unuzda, kendine ait bir sekme grubunda çalışır.
 - **Okuyabileceğiniz bellek** — Bellek, diskinizde markdown olarak durur. Her satırı Ayarlar’dan okuyabilir, düzenleyebilir ya da silebilirsiniz.
 

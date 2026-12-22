@@ -12,7 +12,7 @@
 [ダウンロード](https://github.com/UltraK18/ULTRAI/releases) · [イシュー](https://github.com/UltraK18/ULTRAI/issues) · [言語](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ ULTRAIは、4種類のAI作業をひとつのウィンドウにまとめます�
 | Windows 10 / 11 (x64) | `.msi` | アプリがその場で自動アップデートします |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | 新しいビルドが出るとアプリが知らせます |
 | macOS (Appleシリコン · Intel) | `.dmg` | Appleの公証を受けていないため、初回起動はブロックされます。「プライバシーとセキュリティ › このまま開く」で許可してください |
+| Android 11以降 | `.apk` | コンピューターのULTRAIを、スマートフォンで続けて使えます。サイドバーのいちばん下にあるスマートフォンのボタンを押し、表示されるQRコードを読み取ってください |
 
-**[リリース](https://github.com/UltraK18/ULTRAI/releases)** ページから入手できます。Windows版はすべてのリリースで用意していますが、LinuxとmacOS版は規模の大きいリリースにだけ付きます。お使いのシステム向けのパッケージが載っている、いちばん新しいリリースを選んでください。
+**[リリース](https://github.com/UltraK18/ULTRAI/releases)** ページから入手できます。Windows版とAndroid版はすべてのリリースで用意していますが、Linux版とmacOS版は規模の大きいリリースにだけ付きます。お使いのシステム向けのパッケージが載っている、いちばん新しいリリースを選んでください。
 
-## 4つのモード
+## 4つのタブ
 
 - **チャット** — 接続したどのモデルとも会話できます。チャットごとに専用の作業フォルダーがあるので、AIはあなたのファイルに触れずに書き込みや実行ができます。プロジェクト、メモリ、ディープリサーチもここにあります。
 - **コード** — 実際のプロジェクトフォルダーで作業します。AIが実際のファイルを読んで編集し、変更点はあなたが確認します。
 - **デザイン** — ページやインターフェースを、ライブプレビューの隣で作ります。
-- **スタジオ** — 無限キャンバスで画像と動画を扱います。生成し、配置し、並べ替え、すでにあるものに手を加え続けられます。
+- **スタジオ** — 無限キャンバスで画像と動画を扱います。生成して配置し、レイヤーごとに編集できます。キャンバスは4つまで並べて開けます。
 
-設定、モデル、接続したツールはすべてのモードで共通です。モードを切り替えても、別のモードで進んでいる作業は中断されません。
+設定、モデル、接続したツールはすべてのタブで共通です。タブを切り替えても、別のタブで進んでいる作業は中断されません。
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ ULTRAIは、4種類のAI作業をひとつのウィンドウにまとめます�
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -82,8 +83,11 @@ ULTRAIは、4種類のAI作業をひとつのウィンドウにまとめます�
 - **目標** — 目標を設定すると、独立した評価が各ターンを判定します。AIが自分で完了を宣言することはできません。
 - **ディープリサーチ** — 調べる内容を計画し、並行して検索・読解し、出典付きのレポートを書いてファイルとして残します。
 - **ULTRA** — コードプロジェクトで枝分かれしていく作業向けです。プランナーが計画し、指定したモデルでワーカーが並行して動き、検証を経てマージします。
-- **会話どうしの連携** — ある会話から別の会話へ、モードを問わず作業を渡せます。チャットからコードプロジェクトへ、あるいはスタジオのキャンバスへジョブを送れます。
-- **スマートフォン** — サーバーを有効にすると、スマートフォンのブラウザーで同じアプリを開けます。同じ会話が、両方の画面でリアルタイムに進みます。
+- **スマートフォン** — Androidアプリで、コンピューターのULTRAIを開けます。同じチャットが両方の画面でリアルタイムに進み、スマートフォンのマイク、カメラ、通知も使えます。ほかのスマートフォンではブラウザーから使えます。コンピューターの電源は入れたままにし、外出先では両方の端末をTailscaleのようなプライベートネットワークに接続してください。
+- **音声** — 文字を打つ代わりに声で入力したり、回答を読み上げてもらったり、通話で話しながら進めたりできます。Gemini APIキーが必要です。
+- **チャットからチャットへの引き継ぎ** — チャットから別のチャットへ、タブをまたいで作業を渡せます。渡す先は、コードプロジェクトでもスタジオのキャンバスでもかまいません。
+- **別の進め方を試す** — どの回答からでもチャットをフォークして、違う方向へ進められます。元のチャットはそのまま残ります。
+- **お使いのアプリ** — Notion、Airtable、Linear、Atlassianなどのサービスに、サインインするだけで接続できます。
 - **いつものChrome** — ブラウザー拡張機能を入れると、AIは普段お使いのChromeの中で、専用のタブグループを使って作業します。
 - **読めるメモリ** — メモリはディスク上のMarkdownファイルです。すべての行を設定で読み、編集し、削除できます。
 

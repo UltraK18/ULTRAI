@@ -12,7 +12,7 @@
 [Pobierz](https://github.com/UltraK18/ULTRAI/releases) · [Zgłoszenia](https://github.com/UltraK18/ULTRAI/issues) · [Języki](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ Aplikacja i rozmowy zostają na twoim komputerze. Zapytania trafiają prosto do 
 | Windows 10 / 11 (x64) | `.msi` | Aktualizuje się samodzielnie |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Aplikacja informuje o nowej wersji |
 | macOS (Apple silicon · Intel) | `.dmg` | Brak notaryzacji Apple — przy pierwszym uruchomieniu zezwól na otwarcie w „Prywatność i ochrona” › „Otwórz mimo to” |
+| Android 11 lub nowszy | `.apk` | Aby na telefonie pracować dalej w ULTRAI z twojego komputera, kliknij przycisk telefonu na dole paska bocznego i zeskanuj kod QR |
 
-Pliki znajdziesz w sekcji **[Wydania](https://github.com/UltraK18/ULTRAI/releases)**. Wersja dla Windows powstaje przy każdym wydaniu, a wersje dla systemów Linux i macOS — przy większych, więc wybierz najnowsze wydanie, które zawiera pakiet dla twojego systemu.
+Pliki znajdziesz w sekcji **[Wydania](https://github.com/UltraK18/ULTRAI/releases)**. Wersje dla Windows i Androida powstają przy każdym wydaniu, a wersje dla systemów Linux i macOS — przy większych, więc wybierz najnowsze wydanie, które zawiera pakiet dla twojego systemu.
 
-## Cztery tryby
+## Cztery karty
 
 - **Chat** — Rozmowa z dowolnym połączonym modelem. Każdy czat ma własny folder roboczy, więc asystent może tworzyć i uruchamiać różne rzeczy, nie ruszając twoich plików. Tu znajdziesz projekty, pamięć i głębokie badanie.
 - **Code** — Praca w prawdziwym folderze projektu. Asystent czyta i edytuje rzeczywiste pliki, a ty przeglądasz zmiany.
 - **Design** — Strony i interfejsy tworzone obok podglądu na żywo.
-- **Studio** — Obrazy i wideo na nieskończonej kanwie. Generuj, rozmieszczaj, przestawiaj i dalej dopracowuj to, co już jest.
+- **Studio** — Obrazy i wideo na nieskończonej kanwie. Generuj, rozmieszczaj, edytuj na warstwach i otwieraj obok siebie do czterech kanw.
 
-Tryby mają wspólne ustawienia, modele i połączone narzędzia. Przełączanie nigdy nie przerywa pracy trwającej w innym trybie.
+Karty mają wspólne ustawienia, modele i połączone narzędzia. Przełączanie nigdy nie przerywa pracy trwającej na innej karcie.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Tryby mają wspólne ustawienia, modele i połączone narzędzia. Przełączanie
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -82,8 +83,11 @@ Połącz kilka i wybieraj model do każdej wiadomości.
 - **Cele** — Ustaw cel, a każdą turę sprawdza niezależna ocena. Asystent nie może sam uznać, że skończył.
 - **Głębokie badanie** — Planuje, jak podejść do pytania, równolegle wyszukuje i czyta źródła, a potem pisze raport z przypisami, który zostaje u ciebie jako plik.
 - **ULTRA** — Do pracy, która rozgałęzia się w projekcie z kodem: planista, równolegli wykonawcy na przypisanych przez ciebie modelach, weryfikacja, a na końcu scalenie.
-- **Sesje, które ze sobą rozmawiają** — Sesja może przekazać pracę innej sesji, w dowolnym trybie. Czat może wysłać zadanie do projektu z kodem albo na kanwę studia.
-- **Twój telefon** — Włącz serwer i otwórz tę samą aplikację w przeglądarce telefonu. Te same rozmowy, na żywo w obu miejscach.
+- **Twój telefon** — Aplikacja na Androida otwiera ULTRAI z twojego komputera: te same czaty, na żywo w obu miejscach, a do tego mikrofon, aparat i powiadomienia telefonu. Na innych telefonach możesz używać przeglądarki. Komputer musi być włączony, a poza domem oba urządzenia potrzebują sieci prywatnej, takiej jak Tailscale.
+- **Głos** — Dyktuj zamiast pisać, słuchaj odpowiedzi czytanych na głos albo omawiaj sprawy jak przez telefon. Potrzebny jest klucz API Gemini.
+- **Czaty, które przekazują pracę** — Czat może przekazać zadanie do innego czatu na dowolnej karcie, na przykład do projektu z kodem albo na kanwę studia.
+- **Spróbuj inaczej** — Rozgałęź czat od dowolnej odpowiedzi i poprowadź go w inną stronę; oryginał zostaje bez zmian.
+- **Twoje inne aplikacje** — Połącz Notion, Airtable, Linear, Atlassian i inne usługi, logując się na swoje konto.
 - **Twój własny Chrome** — Dzięki rozszerzeniu przeglądarki asystent pracuje w twoim prawdziwym Chrome, we własnej grupie kart.
 - **Pamięć, którą możesz przeczytać** — Pamięć to tekst w formacie markdown na twoim dysku. Każdy wiersz można przeczytać, edytować lub usunąć w Ustawieniach.
 

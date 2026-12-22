@@ -12,7 +12,7 @@
 [Baixar](https://github.com/UltraK18/ULTRAI/releases) · [Problemas](https://github.com/UltraK18/ULTRAI/issues) · [Idiomas](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ O app e suas conversas ficam no seu computador. As solicitações vão direto pa
 | Windows 10 / 11 (x64) | `.msi` | Atualização automática |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | O app avisa quando sai uma nova versão |
 | macOS (Apple silicon · Intel) | `.dmg` | Sem notarização — na primeira abertura, autorize em Privacidade e Segurança › Abrir Mesmo Assim |
+| Android 11 ou mais recente | `.apk` | Para continuar no celular com o ULTRAI do seu computador, clique no botão de celular, no fim da barra lateral, e escaneie o código QR |
 
-Disponível em **[Versões](https://github.com/UltraK18/ULTRAI/releases)**. Toda versão sai para Windows; as builds para Linux e macOS acompanham as versões maiores, então escolha a versão mais recente que tenha um pacote para o seu sistema.
+Disponível em **[Versões](https://github.com/UltraK18/ULTRAI/releases)**. Toda versão sai para Windows e Android; as builds para Linux e macOS acompanham as versões maiores, então escolha a versão mais recente que tenha um pacote para o seu sistema.
 
-## Quatro modos
+## Quatro abas
 
 - **Chat** — Conversa com qualquer modelo conectado. Cada chat tem sua própria pasta de trabalho, então o assistente pode escrever e executar o que precisar sem mexer nos seus arquivos. Projetos, memória e pesquisa aprofundada ficam aqui.
 - **Code** — Trabalho em uma pasta de projeto real. O assistente lê e edita os próprios arquivos, e você revisa o que mudou.
 - **Design** — Páginas e interfaces, construídas ao lado de uma prévia ao vivo.
-- **Studio** — Imagens e vídeos em um canvas infinito. Gerar, posicionar, reorganizar e seguir refinando o que já está lá.
+- **Studio** — Imagens e vídeos em um canvas infinito. Gerar, posicionar, editar em camadas e abrir até quatro canvas lado a lado.
 
-Os modos compartilham configurações, modelos e ferramentas conectadas. Trocar de modo nunca interrompe o trabalho em andamento em outro modo.
+As abas compartilham configurações, modelos e ferramentas conectadas. Trocar de aba nunca interrompe o trabalho em andamento em outra.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Os modos compartilham configurações, modelos e ferramentas conectadas. Trocar 
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -80,10 +81,13 @@ Conecte várias e escolha o modelo a cada mensagem.
 
 - **Tarefas agendadas** — Diga “de segunda a sexta às 9h” e isso vira uma tarefa de verdade, vinculada àquela conversa. Na hora marcada, o pedido chega lá e o trabalho começa.
 - **Metas** — Defina uma meta e uma avaliação independente julga cada turno. O assistente não pode decidir sozinho que terminou.
-- **Pesquisa aprofundada** — Planeja a pergunta, pesquisa e lê em paralelo, e escreve um relatório com citações que você guarda como arquivo.
+- **Pesquisa aprofundada** — Monta um plano, pesquisa e lê em paralelo, e escreve um relatório com citações que você guarda como arquivo.
 - **ULTRA** — Para trabalhos que se ramificam em um projeto de código: um planejador, executores em paralelo com os modelos que você atribuir, verificação e, por fim, uma mesclagem.
-- **Sessões que conversam** — Uma sessão pode passar trabalho para outra, em qualquer modo. Um chat pode enviar uma tarefa para um projeto de código ou para um canvas do Studio.
-- **Seu celular** — Ative o servidor e abra o mesmo app no navegador do celular. As mesmas conversas, ao vivo nos dois lugares.
+- **Seu celular** — O app para Android abre o ULTRAI do seu computador: os mesmos chats, ao vivo nos dois lugares, com o microfone, a câmera e as notificações do celular. Em outros celulares, dá para usar o navegador. O computador precisa estar ligado e, fora de casa, os dois aparelhos precisam estar em uma rede privada, como a do Tailscale.
+- **Voz** — Dite em vez de digitar, ouça as respostas em voz alta ou converse como em uma ligação. É preciso ter uma chave de API do Gemini.
+- **Chats que passam o trabalho adiante** — Um chat pode passar uma tarefa para outro em qualquer aba, como um projeto de código ou um canvas do Studio.
+- **Tentar outro caminho** — Bifurque um chat a partir de qualquer resposta e siga em outra direção; o original continua como estava.
+- **Seus outros apps** — Conecte serviços como Notion, Airtable, Linear e Atlassian só fazendo login.
 - **Seu próprio Chrome** — Com a extensão do navegador, o assistente trabalha no seu Chrome de verdade, dentro de um grupo de guias só dele.
 - **Memória que você pode ler** — A memória é Markdown no seu disco. Cada linha pode ser lida, editada ou excluída nas Configurações.
 

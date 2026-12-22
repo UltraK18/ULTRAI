@@ -12,7 +12,7 @@
 [Télécharger](https://github.com/UltraK18/ULTRAI/releases) · [Problèmes](https://github.com/UltraK18/ULTRAI/issues) · [Langues](#languages)
 
 [![Release](https://img.shields.io/github/v/release/UltraK18/ULTRAI?style=flat&label=release&color=821c20&labelColor=2b2b2b)](https://github.com/UltraK18/ULTRAI/releases/latest)
-![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-2b2b2b?style=flat)
+![Platforms](https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS%20%C2%B7%20Android-2b2b2b?style=flat)
 
 </div>
 
@@ -34,23 +34,24 @@ L’application et vos conversations restent sur votre ordinateur. Les requêtes
 | Windows 10 / 11 (x64) | `.msi` | Se met à jour automatiquement |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | L’application vous prévient quand une nouvelle version sort |
 | macOS (Apple silicon · Intel) | `.dmg` | Non notarisée — au premier lancement, autorisez-la dans Confidentialité et sécurité › Ouvrir quand même |
+| Android 11 ou version ultérieure | `.apk` | Pour retrouver sur le téléphone l’ULTRAI de votre ordinateur, cliquez sur le bouton du téléphone, en bas de la barre latérale, et scannez le code QR |
 
-Disponible dans les **[Versions](https://github.com/UltraK18/ULTRAI/releases)**. Chaque version est compilée pour Windows ; les compilations Linux et macOS accompagnent les versions plus importantes, choisissez donc la plus récente qui propose un paquet pour votre système.
+Disponible dans les **[Versions](https://github.com/UltraK18/ULTRAI/releases)**. Chaque version est compilée pour Windows et Android ; les compilations Linux et macOS accompagnent les versions plus importantes, choisissez donc la plus récente qui propose un paquet pour votre système.
 
-## Quatre modes
+## Quatre onglets
 
 - **Chat** — Conversation avec n’importe quel modèle connecté. Chaque conversation a son propre dossier de travail, ce qui permet à l’assistant d’écrire et de lancer ce dont il a besoin sans toucher à vos fichiers. Les projets, la mémoire et la recherche approfondie se trouvent ici.
 - **Code** — Travail dans un vrai dossier de projet. L’assistant lit et modifie les fichiers réels, et vous examinez ce qui a changé.
 - **Design** — Pages et interfaces, conçues à côté d’un aperçu en direct.
-- **Studio** — Images et vidéos sur un canevas infini. Générer, placer, réorganiser et continuer d’affiner ce qui existe déjà.
+- **Studio** — Images et vidéos sur un canevas infini. Générer, placer, modifier par calques et ouvrir jusqu’à quatre canevas côte à côte.
 
-Les modes partagent les paramètres, les modèles et les outils connectés. Changer de mode n’interrompt jamais un travail en cours dans un autre mode.
+Les onglets partagent les paramètres, les modèles et les outils connectés. Changer d’onglet n’interrompt jamais un travail en cours dans un autre.
 
 <!-- shots:modes -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code mode" width="32%">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
@@ -58,7 +59,7 @@ Les modes partagent les paramètres, les modèles et les outils connectés. Chan
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
-    <img src="./assets/design-light.png" alt="Design mode" width="32%">
+    <img src="./assets/design-light.png" alt="Design" width="32%">
   </picture>
 </p>
 <!-- /shots:modes -->
@@ -80,10 +81,13 @@ Connectez-en plusieurs et choisissez le modèle à chaque message.
 
 - **Tâches planifiées** — Dites « du lundi au vendredi à 9 h » et cela devient une véritable tâche, rattachée à cette conversation. À l’heure prévue, la demande y arrive et le travail commence.
 - **Objectifs** — Fixez un objectif, et une évaluation indépendante juge chaque tour. L’assistant ne peut pas décider seul qu’il a terminé.
-- **Recherche approfondie** — Planifie la question, cherche et lit en parallèle, puis rédige un rapport avec ses sources, que vous conservez sous forme de fichier.
+- **Recherche approfondie** — Établit un plan, cherche et lit en parallèle, puis rédige un rapport avec ses sources, que vous conservez sous forme de fichier.
 - **ULTRA** — Pour le travail qui se ramifie dans un projet de code : un planificateur, des exécutants en parallèle sur les modèles que vous leur attribuez, une vérification, puis une fusion.
-- **Des sessions qui se parlent** — Une session peut confier du travail à une autre, quel que soit le mode. Une conversation peut envoyer une tâche vers un projet de code ou sur un canevas de Studio.
-- **Votre téléphone** — Activez le serveur et ouvrez la même application dans le navigateur de votre téléphone. Les mêmes conversations, en direct des deux côtés.
+- **Votre téléphone** — L’application Android ouvre l’ULTRAI de votre ordinateur : les mêmes conversations, en direct des deux côtés, avec le micro, l’appareil photo et les notifications du téléphone. Sur les autres téléphones, passez par le navigateur. Votre ordinateur doit être allumé et, hors de chez vous, les deux appareils ont besoin d’un réseau privé comme Tailscale.
+- **À la voix** — Dictez au lieu de taper, faites-vous lire les réponses ou discutez de vive voix, comme au téléphone. Il faut une clé API Gemini.
+- **Des conversations qui se passent le relais** — Une conversation peut confier une tâche à une autre, dans n’importe quel onglet, par exemple à un projet de code ou à un canevas de Studio.
+- **Essayer une autre piste** — Créez une nouvelle branche de la conversation à partir de n’importe quelle réponse et partez dans une autre direction ; l’originale reste telle quelle.
+- **Vos autres applications** — Reliez des services comme Notion, Airtable, Linear et Atlassian en vous connectant à votre compte.
 - **Votre propre Chrome** — Avec l’extension de navigateur, l’assistant travaille dans votre vrai Chrome, au sein de son propre groupe d’onglets.
 - **Une mémoire lisible** — La mémoire est du Markdown sur votre disque. Chaque ligne peut être lue, modifiée ou supprimée dans les Paramètres.
 
