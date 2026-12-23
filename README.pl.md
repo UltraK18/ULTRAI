@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ Pliki znajdziesz w sekcji **[Wydania](https://github.com/UltraK18/ULTRAI/release
 ## Cztery karty
 
 - **Chat** — Rozmowa z dowolnym połączonym modelem. Każdy czat ma własny folder roboczy, więc asystent może tworzyć i uruchamiać różne rzeczy, nie ruszając twoich plików. Tu znajdziesz projekty, pamięć i głębokie badanie.
-- **Code** — Praca w prawdziwym folderze projektu. Asystent czyta i edytuje rzeczywiste pliki, a ty przeglądasz zmiany.
+- **Code** — Praca w prawdziwym folderze projektu. Asystent czyta i edytuje rzeczywiste pliki, a mapa projektu pokazuje, gdzie właśnie pracuje i co się zmieniło.
 - **Design** — Strony i interfejsy tworzone obok podglądu na żywo.
 - **Studio** — Obrazy i wideo na nieskończonej kanwie. Generuj, rozmieszczaj, edytuj na warstwach i otwieraj obok siebie do czterech kanw.
 
@@ -50,12 +50,12 @@ Karty mają wspólne ustawienia, modele i połączone narzędzia. Przełączanie
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ Karty mają wspólne ustawienia, modele i połączone narzędzia. Przełączanie
 | :--- | :--- |
 | Claude Pro / Max | Claude Code na twoim komputerze |
 | ChatGPT Plus / Pro | Logowanie kontem ChatGPT |
-| Subskrypcja Google AI | Antigravity CLI na twoim komputerze |
+| Konto Google, darmowe lub z planem Google AI | Antigravity CLI na twoim komputerze |
 | GitHub Copilot | Logowanie kontem GitHub |
 | SuperGrok / X Premium+ | Logowanie kontem xAI |
 | Klucze API | Anthropic, OpenAI, Google i inni dostawcy albo dowolny serwer zgodny z OpenAI |
 
-Połącz kilka i wybieraj model do każdej wiadomości.
+Połącz kilka i wybieraj model do każdej wiadomości. Jeśli nic nie jest jeszcze połączone, ULTRAI otworzy okno, w którym wybierasz jedną z możliwości; zainstaluje ono to, co potrzebne, i zaprowadzi cię do logowania.
 
 ## Więcej niż okno czatu
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **Praca według harmonogramu** — Powiedz „w każdy dzień roboczy o 9”, a powstanie z tego prawdziwe zadanie przypisane do tej rozmowy. Gdy nadejdzie pora, zadanie trafia do tej samej rozmowy i praca się zaczyna.
 - **Cele** — Ustaw cel, a każdą turę sprawdza niezależna ocena. Asystent nie może sam uznać, że skończył.
 - **Głębokie badanie** — Planuje, jak podejść do pytania, równolegle wyszukuje i czyta źródła, a potem pisze raport z przypisami, który zostaje u ciebie jako plik.
 - **ULTRA** — Do pracy, która rozgałęzia się w projekcie z kodem: planista, równolegli wykonawcy na przypisanych przez ciebie modelach, weryfikacja, a na końcu scalenie.
-- **Twój telefon** — Aplikacja na Androida otwiera ULTRAI z twojego komputera: te same czaty, na żywo w obu miejscach, a do tego mikrofon, aparat i powiadomienia telefonu. Na innych telefonach możesz używać przeglądarki. Komputer musi być włączony, a poza domem oba urządzenia potrzebują sieci prywatnej, takiej jak Tailscale.
+- **Twój telefon** — Aplikacja na Androida otwiera ULTRAI z twojego komputera: te same czaty, na żywo w obu miejscach, a do tego mikrofon, aparat i powiadomienia telefonu. Na innych telefonach możesz używać przeglądarki. Komputer musi być włączony, a poza domem oba urządzenia potrzebują sieci prywatnej, takiej jak Tailscale. Jeśli masz ULTRAI na kilku komputerach, aplikacja przechowuje ich listę, z której możesz wybierać.
 - **Głos** — Dyktuj zamiast pisać, słuchaj odpowiedzi czytanych na głos albo omawiaj sprawy jak przez telefon. Potrzebny jest klucz API Gemini.
 - **Czaty, które przekazują pracę** — Czat może przekazać zadanie do innego czatu na dowolnej karcie, na przykład do projektu z kodem albo na kanwę studia.
-- **Spróbuj inaczej** — Rozgałęź czat od dowolnej odpowiedzi i poprowadź go w inną stronę; oryginał zostaje bez zmian.
+- **Spróbuj inaczej** — Poproś o wygenerowanie odpowiedzi od nowa i zachowaj obie wersje albo rozgałęź czat od dowolnej odpowiedzi; oryginał zostaje bez zmian.
+- **Wskaż konkretnie** — Zaznacz zdanie w odpowiedzi i zacytuj je w następnej wiadomości. Dodaj zakładki do wiadomości, do których chcesz wrócić.
+- **Pokaż komuś** — Zapisz czat lub kanwę jako jeden plik, który otwiera się w każdej przeglądarce, albo jako obraz. Ty wybierasz, co się w nim znajdzie, i najpierw widzisz to dokładnie tak, jak zobaczą inni.
 - **Twoje inne aplikacje** — Połącz Notion, Airtable, Linear, Atlassian i inne usługi, logując się na swoje konto.
 - **Twój własny Chrome** — Dzięki rozszerzeniu przeglądarki asystent pracuje w twoim prawdziwym Chrome, we własnej grupie kart.
-- **Pamięć, którą możesz przeczytać** — Pamięć to tekst w formacie markdown na twoim dysku. Każdy wiersz można przeczytać, edytować lub usunąć w Ustawieniach.
+- **Pamięć, którą możesz przeczytać** — Pamięć to tekst w formacie markdown na twoim dysku. Każdy wiersz można przeczytać, edytować lub usunąć w Ustawieniach, a odpowiedź, która zmieniła pamięć, informuje o tym i pozwala to cofnąć.
 
 ## Zmieniaj po swojemu
 
@@ -97,7 +106,7 @@ Agenci, umiejętności i sekcje promptu systemowego to zwykłe pliki markdown w 
 
 ## Prywatność
 
-Rozmowy i ustawienia są przechowywane na twoim komputerze. Nie ma konta ULTRAI, serwera ULTRAI ani telemetrii.
+Rozmowy i ustawienia są przechowywane na twoim komputerze. Nie ma konta ULTRAI, serwera ULTRAI ani telemetrii. Zdjęcia, które załączasz, tracą dane o lokalizacji i aparacie, zanim zobaczy je AI.
 
 ## Technologie
 

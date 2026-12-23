@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ ULTRAI는 네 가지 AI 작업을 한 창에 담았습니다. 대화, 실제 프
 ## 네 개의 탭
 
 - **채팅** — 연결한 어떤 모델과도 대화합니다. 채팅마다 전용 작업 폴더가 있어, AI가 내 파일을 건드리지 않고 무언가를 쓰고 실행할 수 있습니다. 프로젝트, 메모리, 딥리서치도 여기에 있습니다.
-- **코드** — 실제 프로젝트 폴더에서 작업합니다. AI가 실제 파일을 읽고 고치며, 바뀐 내용은 직접 검토합니다.
+- **코드** — 실제 프로젝트 폴더에서 작업합니다. AI가 실제 파일을 읽고 고치며, 지금 어디를 만지고 있고 무엇이 바뀌었는지는 프로젝트 지도에서 한눈에 보입니다.
 - **디자인** — 실시간 미리보기 옆에서 페이지와 인터페이스를 만듭니다.
 - **스튜디오** — 무한 캔버스에서 이미지와 영상을 다룹니다. 생성하고, 배치하고, 레이어로 고치고, 캔버스를 네 개까지 나란히 펼칩니다.
 
@@ -50,12 +50,12 @@ ULTRAI는 네 가지 AI 작업을 한 창에 담았습니다. 대화, 실제 프
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ ULTRAI는 네 가지 AI 작업을 한 창에 담았습니다. 대화, 실제 프
 | :--- | :--- |
 | Claude Pro / Max | 내 PC의 Claude Code |
 | ChatGPT Plus / Pro | ChatGPT 로그인 |
-| Google AI 구독 | 내 PC의 Antigravity CLI |
+| Google 계정(무료 또는 Google AI 요금제) | 내 PC의 Antigravity CLI |
 | GitHub Copilot | GitHub 로그인 |
 | SuperGrok / X Premium+ | xAI 로그인 |
 | API 키 | Anthropic, OpenAI, Google 등, 또는 OpenAI 호환 서버라면 어디든 |
 
-여러 곳을 연결해 두고 메시지마다 모델을 고를 수 있습니다.
+여러 곳을 연결해 두고 메시지마다 모델을 고를 수 있습니다. 아직 연결한 것이 없으면 안내 창이 뜹니다. 하나를 고르면 필요한 것을 설치하고 로그인 화면까지 열어 줍니다.
 
 ## 채팅 창 그 이상
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **예약 작업** — "평일 9시마다"라고 말하면 그 대화에 묶인 실제 작업이 됩니다. 시간이 되면 같은 대화로 일이 들어오고 AI가 작업을 시작합니다.
 - **목표** — 목표를 정하면 독립된 평가가 매 턴을 판정합니다. AI는 스스로 끝났다고 선언할 수 없습니다.
 - **딥리서치** — 질문을 계획하고, 여러 곳을 동시에 검색해 읽은 뒤, 출처를 단 보고서를 파일로 남깁니다.
 - **ULTRA** — 코드 프로젝트에서 여러 갈래로 나뉘는 작업용입니다. 플래너가 계획을 세우고, 지정한 모델로 작업자들이 나란히 일하고, 검증을 거쳐 병합합니다.
-- **내 휴대폰** — 안드로이드 앱이 내 컴퓨터의 ULTRAI를 엽니다. 같은 채팅이 양쪽에서 실시간으로 이어지고, 휴대폰의 마이크, 카메라, 알림을 씁니다. 다른 휴대폰은 브라우저로 쓸 수 있습니다. 컴퓨터는 켜져 있어야 하고, 집 밖에서는 두 기기를 Tailscale 같은 사설 네트워크로 이어야 합니다.
+- **내 휴대폰** — 안드로이드 앱이 내 컴퓨터의 ULTRAI를 엽니다. 같은 채팅이 양쪽에서 실시간으로 이어지고, 휴대폰의 마이크, 카메라, 알림을 씁니다. 다른 휴대폰은 브라우저로 쓸 수 있습니다. 컴퓨터는 켜져 있어야 하고, 집 밖에서는 두 기기를 Tailscale 같은 사설 네트워크로 이어야 합니다. 여러 컴퓨터에서 ULTRAI를 쓴다면 앱의 목록에서 골라 들어갑니다.
 - **음성** — 말로 쓰고, 답을 소리로 듣고, 통화하듯 이야기합니다. Gemini API 키가 필요합니다.
 - **일을 넘기는 채팅** — 한 채팅이 다른 탭의 채팅에 일을 넘길 수 있습니다. 코드 프로젝트로도, 스튜디오 캔버스로도 보냅니다.
-- **다른 길로 가 보기** — 어느 답에서든 채팅을 포크해 다르게 이어 갑니다. 원래 채팅은 그대로 남습니다.
+- **다른 길로 가 보기** — 답을 다시 만들어 두 가지를 다 남겨 두거나, 어느 답에서든 채팅을 포크해 다르게 이어 갑니다. 원래 채팅은 그대로 남습니다.
+- **콕 집어 말하기** — 답의 한 문장을 드래그해 다음 말에 인용합니다. 다시 볼 자리는 북마크해 둡니다.
+- **보여 주기** — 채팅이나 캔버스를 어느 브라우저에서나 열리는 파일 하나, 또는 그림으로 저장합니다. 넣을 것을 고르고, 남에게 보일 모습을 그대로 미리 봅니다.
 - **내가 쓰는 앱** — Notion, Airtable, Linear, Atlassian 같은 서비스를 로그인만으로 연결합니다.
 - **내 Chrome** — 브라우저 확장 프로그램을 쓰면 AI가 내가 평소 쓰는 Chrome 안의 전용 탭 그룹에서 일합니다.
-- **읽을 수 있는 메모리** — 메모리는 내 디스크에 있는 마크다운 파일입니다. 설정에서 모든 줄을 읽고, 고치고, 지울 수 있습니다.
+- **읽을 수 있는 메모리** — 메모리는 내 디스크에 있는 마크다운 파일입니다. 설정에서 모든 줄을 읽고, 고치고, 지울 수 있습니다. 메모리를 바꾼 답에는 그 표시가 붙고, 거기서 되돌릴 수 있습니다.
 
 ## 원하는 대로 바꾸기
 
@@ -97,7 +106,7 @@ ULTRAI는 네 가지 AI 작업을 한 창에 담았습니다. 대화, 실제 프
 
 ## 개인정보 보호
 
-대화와 설정은 내 컴퓨터에 저장됩니다. ULTRAI 계정도, ULTRAI 서버도, 사용 기록 수집도 없습니다.
+대화와 설정은 내 컴퓨터에 저장됩니다. ULTRAI 계정도, ULTRAI 서버도, 사용 기록 수집도 없습니다. 붙인 사진의 위치와 카메라 정보는 AI에게 가기 전에 지워집니다.
 
 ## 사용 기술
 

@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ Get it from **[Releases](https://github.com/UltraK18/ULTRAI/releases)**. Windows
 ## Four tabs
 
 - **Chat** — Conversation with any connected model. Every chat has its own working folder, so the assistant can write and run things without touching your files. Projects, memory and deep research live here.
-- **Code** — Work in a real project folder. The assistant reads and edits the actual files, and you review what changed.
+- **Code** — Work in a real project folder. The assistant reads and edits the actual files, and a map of the project shows where it is working and what has changed.
 - **Design** — Pages and interfaces, built next to a live preview.
 - **Studio** — Images and video on an infinite canvas. Generate, place, edit in layers, and open up to four canvases side by side.
 
@@ -50,12 +50,12 @@ The tabs share settings, models and connected tools. Switching never interrupts 
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ The tabs share settings, models and connected tools. Switching never interrupts 
 | :--- | :--- |
 | Claude Pro / Max | Claude Code on your PC |
 | ChatGPT Plus / Pro | ChatGPT sign-in |
-| Google AI subscription | Antigravity CLI on your PC |
+| Google account, free or with a Google AI plan | Antigravity CLI on your PC |
 | GitHub Copilot | GitHub sign-in |
 | SuperGrok / X Premium+ | xAI sign-in |
 | API keys | Anthropic, OpenAI, Google and others, or any OpenAI-compatible server |
 
-Connect several and pick the model per message.
+Connect several and pick the model per message. If nothing is connected yet, ULTRAI opens a window where you pick one; it installs what is needed and takes you to the sign-in.
 
 ## Beyond a chat window
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **Scheduled work** — Say "every weekday at 9" and it becomes a real job bound to that conversation. When it fires, the turn arrives there and the work starts.
 - **Goals** — Set a goal and an independent evaluation judges each turn. The assistant cannot declare itself done.
 - **Deep research** — Plans the question, searches and reads in parallel, and writes a cited report you keep as a file.
 - **ULTRA** — For work that fans out in a code project: a planner, parallel workers on the models you assign, verification, then a merge.
-- **Your phone** — The Android app opens the ULTRAI on your computer: the same chats, live in both places, with the phone's microphone, camera and notifications. Other phones can use the browser. Your computer has to be on, and away from home both devices need a private network such as Tailscale.
+- **Your phone** — The Android app opens the ULTRAI on your computer: the same chats, live in both places, with the phone's microphone, camera and notifications. Other phones can use the browser. Your computer has to be on, and away from home both devices need a private network such as Tailscale. With ULTRAI on several computers, the app keeps a list of them to choose from.
 - **Voice** — Dictate instead of typing, have answers read aloud, or talk it through on a call. Uses a Gemini API key.
 - **Chats that hand over work** — A chat can pass a job to another one in any tab, such as a code project or a studio canvas.
-- **Try another way** — Fork a chat from any answer and take it somewhere else; the original stays as it was.
+- **Try another way** — Have an answer made again and keep both versions, or fork the chat from any answer; the original stays as it was.
+- **Point at it** — Select a sentence in an answer and quote it in your next message. Bookmark the messages you will come back to.
+- **Show it to someone** — Save a chat or a canvas as one file that opens in any browser, or as a picture. You choose what goes in and see it first, exactly as others will.
 - **Your other apps** — Connect services such as Notion, Airtable, Linear and Atlassian by signing in.
 - **Your own Chrome** — With the browser extension the assistant works in your real Chrome, inside a tab group of its own.
-- **Memory you can read** — Memory is markdown on your disk. Every line can be read, edited or deleted in Settings.
+- **Memory you can read** — Memory is markdown on your disk. Every line can be read, edited or deleted in Settings, and an answer that changed it says so and lets you undo it.
 
 ## Yours to change
 
@@ -97,7 +106,7 @@ Agents, skills and the sections of the system prompt are plain markdown files un
 
 ## Privacy
 
-Conversations and settings are stored on your computer. There is no ULTRAI account, no ULTRAI server and no telemetry.
+Conversations and settings are stored on your computer. There is no ULTRAI account, no ULTRAI server and no telemetry. Pictures you attach lose their location and camera data before an AI sees them.
 
 ## Built with
 

@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ Last den ned fra **[Utgivelser](https://github.com/UltraK18/ULTRAI/releases)**. 
 ## Fire faner
 
 - **Chat** — Samtaler med hvilken som helst tilkoblet modell. Hver chat har sin egen arbeidsmappe, så assistenten kan skrive og kjøre ting uten å røre filene dine. Prosjekter, minne og dyptgående research finner du her.
-- **Code** — Arbeid i en ekte prosjektmappe. Assistenten leser og redigerer de faktiske filene, og du går gjennom det som er endret.
+- **Code** — Arbeid i en ekte prosjektmappe. Assistenten leser og redigerer de faktiske filene, og et kart over prosjektet viser hvor den jobber og hva som er endret.
 - **Design** — Sider og grensesnitt, bygget ved siden av en forhåndsvisning i sanntid.
 - **Studio** — Bilder og video på et uendelig lerret. Generer, plasser, rediger i lag og åpne opptil fire lerreter side om side.
 
@@ -50,12 +50,12 @@ Fanene deler innstillinger, modeller og tilkoblede verktøy. Når du bytter, bli
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ Fanene deler innstillinger, modeller og tilkoblede verktøy. Når du bytter, bli
 | :--- | :--- |
 | Claude Pro / Max | Claude Code på PC-en din |
 | ChatGPT Plus / Pro | Innlogging med ChatGPT |
-| Google AI-abonnement | Antigravity CLI på PC-en din |
+| Google-konto, gratis eller med et Google AI-abonnement | Antigravity CLI på PC-en din |
 | GitHub Copilot | Innlogging med GitHub |
 | SuperGrok / X Premium+ | Innlogging med xAI |
 | API-nøkler | Anthropic, OpenAI, Google og andre, eller en hvilken som helst OpenAI-kompatibel server |
 
-Koble til flere, og velg modell for hver melding.
+Koble til flere, og velg modell for hver melding. Hvis ingenting er koblet til ennå, åpner ULTRAI et vindu der du velger én; det installerer det som trengs, og tar deg til innloggingen.
 
 ## Mer enn et chatvindu
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **Planlagt arbeid** — Si «alle hverdager kl. 9», så blir det en ekte jobb knyttet til den samtalen. Når tiden kommer, dukker oppgaven opp i samme samtale, og arbeidet starter.
 - **Mål** — Sett et mål, så blir hver runde bedømt av en uavhengig evaluering. Assistenten kan ikke selv erklære seg ferdig.
 - **Dyptgående research** — Legger en plan, søker og leser parallelt, og skriver en rapport med kildehenvisninger som du beholder som en fil.
 - **ULTRA** — For arbeid som forgrener seg i et kodeprosjekt: en planlegger, parallelle agenter på modellene du tildeler, verifisering og til slutt en sammenslåing.
-- **Telefonen din** — Android-appen åpner ULTRAI fra datamaskinen din: de samme chattene, i sanntid på begge steder, med mikrofonen, kameraet og varslene på telefonen. På andre telefoner kan du bruke nettleseren. Datamaskinen må være på, og når du ikke er hjemme, må begge enhetene være på et privat nettverk som Tailscale.
+- **Telefonen din** — Android-appen åpner ULTRAI fra datamaskinen din: de samme chattene, i sanntid på begge steder, med mikrofonen, kameraet og varslene på telefonen. På andre telefoner kan du bruke nettleseren. Datamaskinen må være på, og når du ikke er hjemme, må begge enhetene være på et privat nettverk som Tailscale. Bruker du ULTRAI på flere datamaskiner, har appen en liste over dem som du kan velge fra.
 - **Tale** — Dikter i stedet for å skrive, få svarene lest høyt, eller snakk det gjennom som i en telefonsamtale. Krever en API-nøkkel for Gemini.
 - **Chatter som gir arbeid videre** — En chat kan gi en oppgave videre til en annen i hvilken som helst fane, for eksempel et kodeprosjekt eller et lerret i Studio.
-- **Prøv en annen vei** — Forgren en chat fra et hvilket som helst svar og gå i en annen retning; originalen forblir som den var.
+- **Prøv en annen vei** — Få et svar laget på nytt og behold begge versjonene, eller forgren chatten fra et hvilket som helst svar; originalen forblir som den var.
+- **Pek på det** — Marker en setning i et svar og siter den i neste melding. Sett bokmerke på meldingene du vil tilbake til.
+- **Vis det til noen** — Lagre en chat eller et lerret som én fil som kan åpnes i hvilken som helst nettleser, eller som et bilde. Du velger hva som skal med, og ser det først, nøyaktig slik andre kommer til å se det.
 - **De andre appene dine** — Koble til tjenester som Notion, Airtable, Linear og Atlassian ved å logge inn.
 - **Din egen Chrome** — Med nettleserutvidelsen jobber assistenten i den virkelige Chrome-nettleseren din, i sin egen fanegruppe.
-- **Minne du kan lese** — Minnet er markdown på disken din. Hver linje kan leses, redigeres eller slettes i Innstillinger.
+- **Minne du kan lese** — Minnet er markdown på disken din. Hver linje kan leses, redigeres eller slettes i Innstillinger, og et svar som har endret minnet, sier fra om det og lar deg angre endringen.
 
 ## Tilpass det selv
 
@@ -97,7 +106,7 @@ Agenter, skills og delene av systemprompten er vanlige markdown-filer under `~/.
 
 ## Personvern
 
-Samtaler og innstillinger lagres på datamaskinen din. Det finnes ingen ULTRAI-konto, ingen ULTRAI-server og ingen telemetri.
+Samtaler og innstillinger lagres på datamaskinen din. Det finnes ingen ULTRAI-konto, ingen ULTRAI-server og ingen telemetri. Bilder du legger ved, får fjernet posisjons- og kameradata før en KI ser dem.
 
 ## Bygget med
 

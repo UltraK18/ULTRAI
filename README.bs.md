@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ Aplikaciju preuzmite sa stranice **[Izdanja](https://github.com/UltraK18/ULTRAI/
 ## Četiri kartice
 
 - **Chat** — Razgovor s bilo kojim povezanim modelom. Svaki razgovor ima svoj radni folder, pa asistent može pisati i pokretati stvari bez diranja vaših datoteka. Ovdje su projekti, memorija i dubinsko istraživanje.
-- **Code** — Rad u stvarnom folderu projekta. Asistent čita i uređuje prave datoteke, a vi pregledate šta se promijenilo.
+- **Code** — Rad u stvarnom folderu projekta. Asistent čita i uređuje prave datoteke, a mapa projekta pokazuje gdje trenutno radi i šta se promijenilo.
 - **Design** — Stranice i interfejsi koji nastaju uz pregled uživo.
 - **Studio** — Slike i video na beskonačnom platnu. Generišite, postavljajte, uređujte u slojevima i otvorite do četiri platna jedno pored drugog.
 
@@ -50,12 +50,12 @@ Kartice dijele postavke, modele i povezane alate. Prebacivanje nikad ne prekida 
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ Kartice dijele postavke, modele i povezane alate. Prebacivanje nikad ne prekida 
 | :--- | :--- |
 | Claude Pro / Max | Claude Code na vašem računaru |
 | ChatGPT Plus / Pro | Prijava na ChatGPT |
-| Google AI pretplata | Antigravity CLI na vašem računaru |
+| Google račun, besplatan ili s Google AI planom | Antigravity CLI na vašem računaru |
 | GitHub Copilot | Prijava na GitHub |
 | SuperGrok / X Premium+ | Prijava na xAI |
 | API ključevi | Anthropic, OpenAI, Google i drugi ili bilo koji OpenAI-kompatibilan server |
 
-Povežite više njih i birajte model za svaku poruku.
+Povežite više njih i birajte model za svaku poruku. Ako još ništa nije povezano, ULTRAI otvara prozor u kojem odaberete jednu od mogućnosti; on instalira ono što je potrebno i vodi vas do prijave.
 
 ## Više od prozora za razgovor
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **Zakazani poslovi** — Recite „svakim radnim danom u 9” i to postaje pravi zadatak vezan za taj razgovor. Kad dođe vrijeme, zadatak stiže u isti razgovor i posao počinje.
 - **Ciljevi** — Postavite cilj, a nezavisna procjena ocjenjuje svaki korak. Asistent ne može sam proglasiti da je završio.
 - **Dubinsko istraživanje** — Razrađuje plan za pitanje, paralelno pretražuje i čita, a zatim piše izvještaj s navedenim izvorima, koji ostaje kod vas kao datoteka.
 - **ULTRA** — Za posao koji se u projektu s kodom grana na više strana: planer, paralelni izvršioci na modelima koje dodijelite, provjera, pa spajanje.
-- **Vaš telefon** — Android aplikacija otvara ULTRAI s vašeg računara: isti razgovori, uživo na oba mjesta, uz mikrofon, kameru i obavijesti telefona. Na drugim telefonima možete koristiti pretraživač. Računar mora biti uključen, a van kuće je za oba uređaja potrebna privatna mreža kao što je Tailscale.
+- **Vaš telefon** — Android aplikacija otvara ULTRAI s vašeg računara: isti razgovori, uživo na oba mjesta, uz mikrofon, kameru i obavijesti telefona. Na drugim telefonima možete koristiti pretraživač. Računar mora biti uključen, a van kuće je za oba uređaja potrebna privatna mreža kao što je Tailscale. Ako ULTRAI imate na više računara, aplikacija čuva njihov spisak s kojeg možete birati.
 - **Glas** — Diktirajte umjesto da kucate, slušajte odgovore pročitane naglas ili razgovarajte kao preko telefona. Potreban je Gemini API ključ.
 - **Razgovori koji predaju posao** — Razgovor može predati zadatak drugom razgovoru u bilo kojoj kartici, na primjer projektu s kodom ili studio platnu.
-- **Probajte drugačije** — Od bilo kojeg odgovora napravite novu granu razgovora i nastavite u drugom smjeru; original ostaje kakav je bio.
+- **Probajte drugačije** — Zatražite da se odgovor napravi ponovo i zadržite obje verzije, ili od bilo kojeg odgovora napravite novu granu razgovora; original ostaje kakav je bio.
+- **Pokažite tačno na to** — Odaberite rečenicu u odgovoru i citirajte je u sljedećoj poruci. Stavite oznaku na poruke kojima ćete se vraćati.
+- **Pokažite nekome** — Sačuvajte razgovor ili platno kao jednu datoteku koja se otvara u svakom pretraživaču, ili kao sliku. Vi birate šta ulazi i prvo to vidite tačno onako kako će vidjeti drugi.
 - **Vaše druge aplikacije** — Povežite servise kao što su Notion, Airtable, Linear i Atlassian prijavom na svoj račun.
 - **Vaš vlastiti Chrome** — Uz proširenje za pretraživač asistent radi u vašem pravom Chrome pretraživaču, u vlastitoj grupi kartica.
-- **Memorija koju možete pročitati** — Memorija je markdown na vašem disku. Svaki red možete pročitati, izmijeniti ili obrisati u postavkama.
+- **Memorija koju možete pročitati** — Memorija je markdown na vašem disku. Svaki red možete pročitati, izmijeniti ili obrisati u postavkama, a odgovor koji ju je promijenio to naznači i omogućava vam da izmjenu poništite.
 
 ## Prilagodite po svome
 
@@ -97,7 +106,7 @@ Agenti, vještine i dijelovi sistemskog prompta obične su markdown datoteke u `
 
 ## Privatnost
 
-Razgovori i postavke čuvaju se na vašem računaru. Nema ULTRAI korisničkog računa, ULTRAI servera ni telemetrije.
+Razgovori i postavke čuvaju se na vašem računaru. Nema ULTRAI korisničkog računa, ULTRAI servera ni telemetrije. Fotografije koje priložite ostaju bez podataka o lokaciji i kameri prije nego što ih vidi AI.
 
 ## Izrađeno pomoću
 

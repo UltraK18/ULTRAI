@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
 ## 四个标签页
 
 - **对话** — 与任意已连接的模型交谈。每个对话都有独立的工作文件夹，助手可以在其中写入和运行内容，不会碰到你的文件。项目、记忆和深度研究也都在这里。
-- **代码** — 在真实的项目文件夹中工作。助手读取并修改实际的文件，改动由你来审阅。
+- **代码** — 在真实的项目文件夹中工作。助手读取并修改实际的文件，项目地图会显示它正在哪里工作、哪些地方有改动。
 - **设计** — 在实时预览旁构建页面和界面。
 - **工作室** — 在无限画布上处理图像和视频。生成、摆放、分图层编辑，最多可以并排打开四个画布。
 
@@ -50,12 +50,12 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
 | :--- | :--- |
 | Claude Pro / Max | 你电脑上的 Claude Code |
 | ChatGPT Plus / Pro | 登录 ChatGPT |
-| Google AI 订阅 | 你电脑上的 Antigravity CLI |
+| Google 账号（免费版，或订有 Google AI 套餐） | 你电脑上的 Antigravity CLI |
 | GitHub Copilot | 登录 GitHub |
 | SuperGrok / X Premium+ | 登录 xAI |
 | API 密钥 | Anthropic、OpenAI、Google 等，或任何兼容 OpenAI 的服务器 |
 
-可以同时连接多个，并为每条消息单独选择模型。
+可以同时连接多个，并为每条消息单独选择模型。如果还什么都没有连接，ULTRAI 会打开一个窗口让你挑选一个；它会安装所需的内容，并带你去登录。
 
 ## 不止是聊天窗口
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **定时任务** — 说一句“每个工作日 9 点”，它就会成为绑定在这个对话上的真实任务。时间一到，任务会出现在同一个对话里，工作随即开始。
 - **目标** — 设定目标后，由独立的评估来判断每一轮。助手不能自行宣布完成。
 - **深度研究** — 先拟定研究计划，再并行搜索和阅读，写出带引用的报告，并以文件形式保存。
 - **ULTRA** — 适用于在代码项目中需要分头推进的工作：先由规划者制定计划，再由执行者用你指定的模型并行工作，验证之后合并。
-- **你的手机** — Android 应用打开的就是你电脑上的 ULTRAI：同样的对话，两边实时同步，还能使用手机的麦克风、摄像头和通知。其他手机可以用浏览器打开。电脑需要保持开机；出门在外时，两台设备都要连上 Tailscale 这样的私有网络。
+- **你的手机** — Android 应用打开的就是你电脑上的 ULTRAI：同样的对话，两边实时同步，还能使用手机的麦克风、摄像头和通知。其他手机可以用浏览器打开。电脑需要保持开机；出门在外时，两台设备都要连上 Tailscale 这样的私有网络。如果你在多台电脑上使用 ULTRAI，应用会保存一份电脑列表供你选择。
 - **语音** — 可以用说话代替打字，听助手朗读回答，也可以像打电话一样直接聊。需要 Gemini API 密钥。
 - **对话之间交接工作** — 一个对话可以把任务交给任意标签页中的另一个对话，比如某个代码项目，或工作室的画布。
-- **换个方向试试** — 从任意一条回答分叉出新的对话，往别的方向继续；原来的对话保持不变。
+- **换个方向试试** — 让回答重新生成一次，两个版本都保留；或者从任意一条回答分叉出新的对话。原来的对话保持不变。
+- **指着说** — 选中回答里的一句话，在下一条消息中引用。以后还要回看的消息，可以加上书签。
+- **拿给别人看** — 把对话或画布保存为一个任何浏览器都能打开的文件，或保存为图片。放进哪些内容由你选择，并且可以先看到别人将看到的样子，分毫不差。
 - **你常用的其他应用** — 登录即可连接 Notion、Airtable、Linear、Atlassian 等服务。
 - **你自己的 Chrome** — 借助浏览器扩展，助手在你平时使用的 Chrome 中、在它专属的标签页组里工作。
-- **看得见的记忆** — 记忆就是你磁盘上的 Markdown 文件。每一行都可以在设置中查看、编辑或删除。
+- **看得见的记忆** — 记忆就是你磁盘上的 Markdown 文件。每一行都可以在设置中查看、编辑或删除；改动过记忆的回答会注明这一点，并可让你撤销。
 
 ## 随你修改
 
@@ -97,7 +106,7 @@ ULTRAI 把四类 AI 工作放进同一个窗口：对话、在真实的项目文
 
 ## 隐私
 
-对话和设置都保存在你的电脑上。没有 ULTRAI 账号，没有 ULTRAI 服务器，也没有遥测。
+对话和设置都保存在你的电脑上。没有 ULTRAI 账号，没有 ULTRAI 服务器，也没有遥测。你附加的照片在交给 AI 之前，会去掉位置和相机信息。
 
 ## 技术栈
 

@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ Erhältlich unter **[Releases](https://github.com/UltraK18/ULTRAI/releases)**. B
 ## Vier Tabs
 
 - **Chat** – Unterhaltungen mit jedem verbundenen Modell. Jeder Chat hat seinen eigenen Arbeitsordner, sodass der Assistent schreiben und ausführen kann, was er braucht, ohne deine Dateien anzufassen. Projekte, Gedächtnis und Tiefenrecherche sind hier zu Hause.
-- **Code** – Arbeit in einem echten Projektordner. Der Assistent liest und bearbeitet die tatsächlichen Dateien, und du prüfst, was sich geändert hat.
+- **Code** – Arbeit in einem echten Projektordner. Der Assistent liest und bearbeitet die tatsächlichen Dateien, und eine Karte des Projekts zeigt, wo er gerade arbeitet und was sich geändert hat.
 - **Design** – Seiten und Oberflächen, gebaut neben einer Live-Vorschau.
 - **Studio** – Bilder und Videos auf einer unendlichen Leinwand. Erzeugen, platzieren, in Ebenen bearbeiten und bis zu vier Leinwände nebeneinander öffnen.
 
@@ -50,12 +50,12 @@ Die Tabs teilen sich Einstellungen, Modelle und verbundene Werkzeuge. Ein Wechse
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ Die Tabs teilen sich Einstellungen, Modelle und verbundene Werkzeuge. Ein Wechse
 | :--- | :--- |
 | Claude Pro / Max | Claude Code auf deinem PC |
 | ChatGPT Plus / Pro | Anmeldung bei ChatGPT |
-| Abo für Google AI | Antigravity CLI auf deinem PC |
+| Google-Konto, kostenlos oder mit Abo für Google AI | Antigravity CLI auf deinem PC |
 | GitHub Copilot | Anmeldung bei GitHub |
 | SuperGrok / X Premium+ | Anmeldung bei xAI |
 | API-Schlüssel | Anthropic, OpenAI, Google und andere oder jeder OpenAI-kompatible Server |
 
-Verbinde mehrere und wähle das Modell pro Nachricht.
+Verbinde mehrere und wähle das Modell pro Nachricht. Ist noch nichts verbunden, öffnet ULTRAI ein Fenster, in dem du eines auswählst; es installiert, was dafür nötig ist, und führt dich zur Anmeldung.
 
 ## Mehr als ein Chatfenster
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **Geplante Aufgaben** – Sag „montags bis freitags um 9 Uhr“, und daraus wird ein echter Job, der an diese Unterhaltung gebunden ist. Zur geplanten Zeit kommt der Auftrag genau dort an, und die Arbeit beginnt.
 - **Ziele** – Setz dir ein Ziel, und eine unabhängige Bewertung beurteilt jede Runde. Der Assistent kann sich nicht selbst für fertig erklären.
 - **Tiefenrecherche** – Erstellt einen Rechercheplan, sucht und liest parallel und schreibt einen Bericht mit Quellenangaben, den du als Datei behältst.
 - **ULTRA** – Für Arbeit, die sich in einem Codeprojekt auffächert: ein Planer, parallele Worker mit den Modellen, die du zuweist, eine Prüfung, dann ein Merge.
-- **Dein Smartphone** – Die Android-App öffnet das ULTRAI auf deinem Rechner: dieselben Chats, live auf beiden Geräten, dazu Mikrofon, Kamera und Benachrichtigungen des Smartphones. Auf anderen Smartphones nutzt du den Browser. Dein Rechner muss eingeschaltet sein, und unterwegs brauchen beide Geräte ein privates Netzwerk wie Tailscale.
+- **Dein Smartphone** – Die Android-App öffnet das ULTRAI auf deinem Rechner: dieselben Chats, live auf beiden Geräten, dazu Mikrofon, Kamera und Benachrichtigungen des Smartphones. Auf anderen Smartphones nutzt du den Browser. Dein Rechner muss eingeschaltet sein, und unterwegs brauchen beide Geräte ein privates Netzwerk wie Tailscale. Nutzt du ULTRAI auf mehreren Rechnern, führt die App eine Liste davon, aus der du wählen kannst.
 - **Sprechen statt tippen** – Diktiere deine Nachrichten, lass dir Antworten vorlesen oder besprich alles wie am Telefon. Dafür brauchst du einen Gemini-API-Schlüssel.
 - **Chats, die Arbeit weitergeben** – Ein Chat kann eine Aufgabe an einen anderen Chat übergeben, egal in welchem Tab, zum Beispiel an ein Codeprojekt oder eine Studio-Leinwand.
-- **Einen anderen Weg probieren** – Zweige von jeder Antwort einen neuen Chat ab und mach in einer anderen Richtung weiter; das Original bleibt, wie es war.
+- **Einen anderen Weg probieren** – Lass eine Antwort neu erzeugen und behalte beide Fassungen, oder zweige von jeder Antwort einen neuen Chat ab; das Original bleibt, wie es war.
+- **Genau darauf zeigen** – Markiere einen Satz in einer Antwort und zitiere ihn in deiner nächsten Nachricht. Setze Lesezeichen bei den Nachrichten, zu denen du zurückkehren willst.
+- **Jemandem zeigen** – Speichere einen Chat oder eine Leinwand als einzelne Datei, die sich in jedem Browser öffnen lässt, oder als Bild. Du wählst, was hineinkommt, und siehst es vorher genau so, wie andere es sehen werden.
 - **Deine anderen Apps** – Verbinde Dienste wie Notion, Airtable, Linear und Atlassian einfach per Anmeldung.
 - **Dein eigenes Chrome** – Mit der Browsererweiterung arbeitet der Assistent in deinem echten Chrome, in einer eigenen Tabgruppe.
-- **Ein Gedächtnis, das du lesen kannst** – Das Gedächtnis liegt als Markdown auf deiner Festplatte. Jede Zeile lässt sich in den Einstellungen lesen, bearbeiten oder löschen.
+- **Ein Gedächtnis, das du lesen kannst** – Das Gedächtnis liegt als Markdown auf deiner Festplatte. Jede Zeile lässt sich in den Einstellungen lesen, bearbeiten oder löschen, und eine Antwort, die das Gedächtnis geändert hat, weist darauf hin und lässt dich die Änderung rückgängig machen.
 
 ## Selbst anpassen
 
@@ -97,7 +106,7 @@ Agenten, Skills und die Abschnitte des Systemprompts sind einfache Markdown-Date
 
 ## Datenschutz
 
-Unterhaltungen und Einstellungen werden auf deinem Rechner gespeichert. Es gibt kein ULTRAI-Konto, keinen ULTRAI-Server und keine Telemetrie.
+Unterhaltungen und Einstellungen werden auf deinem Rechner gespeichert. Es gibt kein ULTRAI-Konto, keinen ULTRAI-Server und keine Telemetrie. Aus Bildern, die du anhängst, werden Standort- und Kameradaten entfernt, bevor eine KI sie sieht.
 
 ## Gebaut mit
 

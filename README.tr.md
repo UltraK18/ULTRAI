@@ -19,7 +19,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-    <img src="./assets/hero-light.png" alt="ULTRAI" width="100%">
+    <img src="./assets/hero-light.png" alt="ULTRAI Studio: two canvases side by side with the chat" width="100%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@ Uygulama ve sohbetleriniz bilgisayarınızda kalır. İstekler doğrudan bağlad
 ## Dört sekme
 
 - **Chat** — Bağladığınız herhangi bir modelle sohbet. Her sohbetin kendi çalışma klasörü vardır; böylece asistan sizin dosyalarınıza dokunmadan bir şeyler yazıp çalıştırabilir. Projeler, bellek ve derin araştırma burada yer alır.
-- **Code** — Gerçek bir proje klasöründe çalışma. Asistan asıl dosyaları okur ve düzenler, siz de nelerin değiştiğini incelersiniz.
+- **Code** — Gerçek bir proje klasöründe çalışma. Asistan asıl dosyaları okur ve düzenler; bir proje haritası da nerede çalıştığını ve nelerin değiştiğini gösterir.
 - **Design** — Canlı önizlemenin yanında oluşturulan sayfalar ve arayüzler.
 - **Studio** — Sonsuz bir tuvalde görseller ve videolar. Üretin, yerleştirin, katmanlarla düzenleyin ve en fazla dört tuvali yan yana açın.
 
@@ -50,12 +50,12 @@ Sekmeler ayarları, modelleri ve bağlı araçları ortak kullanır. Sekme deği
 <!-- shots:modes -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
-    <img src="./assets/code-light.png" alt="Code" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chat-dark.png">
+    <img src="./assets/chat-light.png" alt="Chat" width="32%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/canvas-dark.png">
-    <img src="./assets/canvas-light.png" alt="Canvas" width="32%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/code-dark.png">
+    <img src="./assets/code-light.png" alt="Code" width="32%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/design-dark.png">
@@ -70,26 +70,35 @@ Sekmeler ayarları, modelleri ve bağlı araçları ortak kullanır. Sekme deği
 | :--- | :--- |
 | Claude Pro / Max | Bilgisayarınızdaki Claude Code |
 | ChatGPT Plus / Pro | ChatGPT ile giriş |
-| Google AI aboneliği | Bilgisayarınızdaki Antigravity CLI |
+| Google hesabı (ücretsiz ya da Google AI planlı) | Bilgisayarınızdaki Antigravity CLI |
 | GitHub Copilot | GitHub ile giriş |
 | SuperGrok / X Premium+ | xAI ile giriş |
 | API anahtarları | Anthropic, OpenAI, Google ve diğerleri ya da OpenAI uyumlu herhangi bir sunucu |
 
-Birkaçını bağlayın ve modeli her mesaj için ayrı seçin.
+Birkaçını bağlayın ve modeli her mesaj için ayrı seçin. Henüz hiçbir bağlantı yoksa ULTRAI, birini seçtiğiniz bir pencere açar; gerekenleri kurar ve sizi oturum açma ekranına götürür.
 
 ## Bir sohbet penceresinden fazlası
+
+<!-- shots:phone -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/phone-dark.png">
+    <img src="./assets/phone-light.png" alt="The same chat on a phone" width="210" align="right">
+  </picture>
+<!-- /shots:phone -->
 
 - **Zamanlanmış işler** — “Her hafta içi saat 9’da” deyin; bu, o sohbete bağlı gerçek bir göreve dönüşür. Zamanı geldiğinde görev aynı sohbete gelir ve iş başlar.
 - **Hedefler** — Bir hedef belirleyin; her adımı bağımsız bir değerlendirme denetler. Asistan işi bitirdiğini kendi başına ilan edemez.
 - **Derin araştırma** — Bir plan hazırlar, paralel olarak arar ve okur, ardından dosya olarak saklayacağınız, kaynakları belirtilmiş bir rapor yazar.
 - **ULTRA** — Bir kod projesinde birçok kola ayrılan işler için: bir planlayıcı, atadığınız modellerle paralel çalışan ajanlar, doğrulama ve ardından birleştirme.
-- **Telefonunuz** — Android uygulaması, bilgisayarınızdaki ULTRAI’ı açar: aynı sohbetler iki yerde de canlı sürer; telefonun mikrofonunu, kamerasını ve bildirimlerini de kullanabilirsiniz. Diğer telefonlarda tarayıcı yeterlidir. Bilgisayarınız açık olmalı; ev dışındayken iki cihaz da Tailscale gibi özel bir ağa bağlı olmalıdır.
+- **Telefonunuz** — Android uygulaması, bilgisayarınızdaki ULTRAI’ı açar: aynı sohbetler iki yerde de canlı sürer; telefonun mikrofonunu, kamerasını ve bildirimlerini de kullanabilirsiniz. Diğer telefonlarda tarayıcı yeterlidir. Bilgisayarınız açık olmalı; ev dışındayken iki cihaz da Tailscale gibi özel bir ağa bağlı olmalıdır. ULTRAI’ı birden fazla bilgisayarda kullanıyorsanız, uygulama aralarından seçebilmeniz için bunların bir listesini tutar.
 - **Ses** — Yazmak yerine dikte edin, yanıtları sesli dinleyin ya da telefonda konuşur gibi sohbet edin. Gemini API anahtarı gerekir.
 - **İş devreden sohbetler** — Bir sohbet, herhangi bir sekmedeki başka bir sohbete iş devredebilir; örneğin bir kod projesine ya da bir stüdyo tuvaline.
-- **Başka bir yol deneyin** — Sohbeti istediğiniz yanıttan dallandırıp başka bir yöne götürün; asıl sohbet olduğu gibi kalır.
+- **Başka bir yol deneyin** — Bir yanıtı yeniden oluşturtup iki sürümü de saklayın ya da sohbeti istediğiniz yanıttan dallandırın; asıl sohbet olduğu gibi kalır.
+- **Tam yerini gösterin** — Yanıttaki bir cümleyi seçip sonraki mesajınızda alıntılayın. Döneceğiniz mesajları yer imlerine ekleyin.
+- **Birine gösterin** — Bir sohbeti ya da tuvali, her tarayıcıda açılan tek bir dosya veya bir resim olarak kaydedin. İçine neyin gireceğini siz seçer ve sonucu önceden, başkalarının göreceği haliyle görürsünüz.
 - **Diğer uygulamalarınız** — Notion, Airtable, Linear ve Atlassian gibi hizmetleri hesabınıza giriş yaparak bağlayın.
 - **Kendi Chrome’unuz** — Tarayıcı eklentisi sayesinde asistan gerçek Chrome’unuzda, kendine ait bir sekme grubunda çalışır.
-- **Okuyabileceğiniz bellek** — Bellek, diskinizde markdown olarak durur. Her satırı Ayarlar’dan okuyabilir, düzenleyebilir ya da silebilirsiniz.
+- **Okuyabileceğiniz bellek** — Bellek, diskinizde markdown olarak durur. Her satırı Ayarlar’dan okuyabilir, düzenleyebilir ya da silebilirsiniz; belleği değiştiren yanıt da bunu belirtir ve değişikliği geri almanızı sağlar.
 
 ## Dilediğiniz gibi değiştirin
 
@@ -97,7 +106,7 @@ Ajanlar, beceriler ve sistem isteminin bölümleri, `~/.ultrai` altındaki düz 
 
 ## Gizlilik
 
-Sohbetler ve ayarlar bilgisayarınızda saklanır. ULTRAI hesabı, ULTRAI sunucusu ve telemetri yoktur.
+Sohbetler ve ayarlar bilgisayarınızda saklanır. ULTRAI hesabı, ULTRAI sunucusu ve telemetri yoktur. Eklediğiniz resimlerdeki konum ve kamera bilgileri, bir yapay zekâ onları görmeden önce silinir.
 
 ## Kullanılan teknolojiler
 
