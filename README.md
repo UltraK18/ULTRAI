@@ -31,7 +31,7 @@ The app and your conversations stay on your computer. Requests go straight to th
 
 | System | Package | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Updates itself in place |
+| Windows 11 (x64) | `.msi` | Updates itself in place |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | The app tells you when a new build is out |
 | macOS (Apple silicon · Intel) | `.dmg` | Not notarized — on first launch, allow it under Privacy & Security › Open Anyway |
 | Android 11 or later | `.apk` | Continues the ULTRAI on your computer — scan the QR code behind the phone button at the bottom of the sidebar |
@@ -91,13 +91,14 @@ Connect several and pick the model per message. If nothing is connected yet, ULT
 - **Deep research** — Plans the question, searches and reads in parallel, and writes a cited report you keep as a file.
 - **ULTRA** — For work that fans out in a code project: a planner, parallel workers on the models you assign, verification, then a merge.
 - **Your phone** — The Android app opens the ULTRAI on your computer: the same chats, live in both places, with the phone's microphone, camera and notifications. Other phones can use the browser. Your computer has to be on, and away from home both devices need a private network such as Tailscale. With ULTRAI on several computers, the app keeps a list of them to choose from.
-- **Voice** — Dictate instead of typing, have answers read aloud, or talk it through on a call. Uses a Gemini API key.
+- **Voice** — Dictate instead of typing, have answers read aloud, or talk it through on a call. Calls need a Gemini API key.
 - **Chats that hand over work** — A chat can pass a job to another one in any tab, such as a code project or a studio canvas.
 - **Try another way** — Have an answer made again and keep both versions, or fork the chat from any answer; the original stays as it was.
 - **Point at it** — Select a sentence in an answer and quote it in your next message. Bookmark the messages you will come back to.
 - **Show it to someone** — Save a chat or a canvas as one file that opens in any browser, or as a picture. You choose what goes in and see it first, exactly as others will.
 - **Your other apps** — Connect services such as Notion, Airtable, Linear and Atlassian by signing in.
 - **Your own Chrome** — With the browser extension the assistant works in your real Chrome, inside a tab group of its own.
+- **Your PC (beta)** — In a chat where you switch it on, the assistant opens programs on your Windows PC, clicks and types for you. It works in the background with a pointer of its own and leaves your mouse and keyboard to you. When something can't be done that way, the screen turns red to tell you first, and only for that time does it use them.
 - **Memory you can read** — Memory is markdown on your disk. Every line can be read, edited or deleted in Settings, and an answer that changed it says so and lets you undo it.
 
 ## Yours to change

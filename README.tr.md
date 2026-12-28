@@ -31,7 +31,7 @@ Uygulama ve sohbetleriniz bilgisayarınızda kalır. İstekler doğrudan bağlad
 
 | Sistem | Paket | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Kendi kendini günceller |
+| Windows 11 (x64) | `.msi` | Kendi kendini günceller |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Yeni bir sürüm çıktığında uygulama haber verir |
 | macOS (Apple silicon · Intel) | `.dmg` | Apple tarafından notarize edilmedi — ilk açılışta Gizlilik ve Güvenlik › Yine de Aç ile izin verin |
 | Android 11 ve üzeri | `.apk` | Bilgisayarınızdaki ULTRAI’a telefondan devam edin — kenar çubuğunun en altındaki telefon düğmesine basıp QR kodunu okutun |
@@ -91,13 +91,14 @@ Birkaçını bağlayın ve modeli her mesaj için ayrı seçin. Henüz hiçbir b
 - **Derin araştırma** — Bir plan hazırlar, paralel olarak arar ve okur, ardından dosya olarak saklayacağınız, kaynakları belirtilmiş bir rapor yazar.
 - **ULTRA** — Bir kod projesinde birçok kola ayrılan işler için: bir planlayıcı, atadığınız modellerle paralel çalışan ajanlar, doğrulama ve ardından birleştirme.
 - **Telefonunuz** — Android uygulaması, bilgisayarınızdaki ULTRAI’ı açar: aynı sohbetler iki yerde de canlı sürer; telefonun mikrofonunu, kamerasını ve bildirimlerini de kullanabilirsiniz. Diğer telefonlarda tarayıcı yeterlidir. Bilgisayarınız açık olmalı; ev dışındayken iki cihaz da Tailscale gibi özel bir ağa bağlı olmalıdır. ULTRAI’ı birden fazla bilgisayarda kullanıyorsanız, uygulama aralarından seçebilmeniz için bunların bir listesini tutar.
-- **Ses** — Yazmak yerine dikte edin, yanıtları sesli dinleyin ya da telefonda konuşur gibi sohbet edin. Gemini API anahtarı gerekir.
+- **Ses** — Yazmak yerine dikte edin, yanıtları sesli dinleyin ya da telefonda konuşur gibi sohbet edin. Aramalar için Gemini API anahtarı gerekir.
 - **İş devreden sohbetler** — Bir sohbet, herhangi bir sekmedeki başka bir sohbete iş devredebilir; örneğin bir kod projesine ya da bir stüdyo tuvaline.
 - **Başka bir yol deneyin** — Bir yanıtı yeniden oluşturtup iki sürümü de saklayın ya da sohbeti istediğiniz yanıttan dallandırın; asıl sohbet olduğu gibi kalır.
 - **Tam yerini gösterin** — Yanıttaki bir cümleyi seçip sonraki mesajınızda alıntılayın. Döneceğiniz mesajları yer imlerine ekleyin.
 - **Birine gösterin** — Bir sohbeti ya da tuvali, her tarayıcıda açılan tek bir dosya veya bir resim olarak kaydedin. İçine neyin gireceğini siz seçer ve sonucu önceden, başkalarının göreceği haliyle görürsünüz.
 - **Diğer uygulamalarınız** — Notion, Airtable, Linear ve Atlassian gibi hizmetleri hesabınıza giriş yaparak bağlayın.
 - **Kendi Chrome’unuz** — Tarayıcı eklentisi sayesinde asistan gerçek Chrome’unuzda, kendine ait bir sekme grubunda çalışır.
+- **Kendi bilgisayarınız (beta)** — Bu özelliği açtığınız sohbette asistan, Windows bilgisayarınızda programları açar, sizin yerinize tıklar ve yazar. Kendi imleciyle arka planda çalışır, fare ile klavyeyi size bırakır. Bir iş bu şekilde yapılamadığında önce size haber vermek için ekran kırmızıya döner ve asistan bunları yalnızca o süre boyunca kullanır.
 - **Okuyabileceğiniz bellek** — Bellek, diskinizde markdown olarak durur. Her satırı Ayarlar’dan okuyabilir, düzenleyebilir ya da silebilirsiniz; belleği değiştiren yanıt da bunu belirtir ve değişikliği geri almanızı sağlar.
 
 ## Dilediğiniz gibi değiştirin

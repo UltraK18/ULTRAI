@@ -31,7 +31,7 @@ Die App und deine Unterhaltungen bleiben auf deinem Rechner. Anfragen gehen dire
 
 | System | Paket | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Aktualisiert sich selbst |
+| Windows 11 (x64) | `.msi` | Aktualisiert sich selbst |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Die App meldet, wenn ein neuer Build erscheint |
 | macOS (Apple silicon · Intel) | `.dmg` | Nicht notarisiert – erlaube den ersten Start unter Datenschutz & Sicherheit › Dennoch öffnen |
 | Android 11 oder neuer | `.apk` | Damit machst du am Smartphone mit dem ULTRAI auf deinem Rechner weiter – klicke am Rechner unten in der Seitenleiste auf die Smartphone-Schaltfläche und scanne den QR-Code |
@@ -91,13 +91,14 @@ Verbinde mehrere und wähle das Modell pro Nachricht. Ist noch nichts verbunden,
 - **Tiefenrecherche** – Erstellt einen Rechercheplan, sucht und liest parallel und schreibt einen Bericht mit Quellenangaben, den du als Datei behältst.
 - **ULTRA** – Für Arbeit, die sich in einem Codeprojekt auffächert: ein Planer, parallele Worker mit den Modellen, die du zuweist, eine Prüfung, dann ein Merge.
 - **Dein Smartphone** – Die Android-App öffnet das ULTRAI auf deinem Rechner: dieselben Chats, live auf beiden Geräten, dazu Mikrofon, Kamera und Benachrichtigungen des Smartphones. Auf anderen Smartphones nutzt du den Browser. Dein Rechner muss eingeschaltet sein, und unterwegs brauchen beide Geräte ein privates Netzwerk wie Tailscale. Nutzt du ULTRAI auf mehreren Rechnern, führt die App eine Liste davon, aus der du wählen kannst.
-- **Sprechen statt tippen** – Diktiere deine Nachrichten, lass dir Antworten vorlesen oder besprich alles wie am Telefon. Dafür brauchst du einen Gemini-API-Schlüssel.
+- **Sprechen statt tippen** – Diktiere deine Nachrichten, lass dir Antworten vorlesen oder besprich alles wie am Telefon. Für Anrufe brauchst du einen Gemini-API-Schlüssel.
 - **Chats, die Arbeit weitergeben** – Ein Chat kann eine Aufgabe an einen anderen Chat übergeben, egal in welchem Tab, zum Beispiel an ein Codeprojekt oder eine Studio-Leinwand.
 - **Einen anderen Weg probieren** – Lass eine Antwort neu erzeugen und behalte beide Fassungen, oder zweige von jeder Antwort einen neuen Chat ab; das Original bleibt, wie es war.
 - **Genau darauf zeigen** – Markiere einen Satz in einer Antwort und zitiere ihn in deiner nächsten Nachricht. Setze Lesezeichen bei den Nachrichten, zu denen du zurückkehren willst.
 - **Jemandem zeigen** – Speichere einen Chat oder eine Leinwand als einzelne Datei, die sich in jedem Browser öffnen lässt, oder als Bild. Du wählst, was hineinkommt, und siehst es vorher genau so, wie andere es sehen werden.
 - **Deine anderen Apps** – Verbinde Dienste wie Notion, Airtable, Linear und Atlassian einfach per Anmeldung.
 - **Dein eigenes Chrome** – Mit der Browsererweiterung arbeitet der Assistent in deinem echten Chrome, in einer eigenen Tabgruppe.
+- **Dein PC (Beta)** – In einem Chat, in dem du es einschaltest, öffnet der Assistent Programme auf deinem Windows-PC, klickt und tippt für dich. Er arbeitet im Hintergrund mit einem eigenen Zeiger und überlässt dir Maus und Tastatur. Wenn etwas so nicht geht, wird der Bildschirm rot, um es dir vorher zu sagen, und nur für diese Zeit benutzt er beides.
 - **Ein Gedächtnis, das du lesen kannst** – Das Gedächtnis liegt als Markdown auf deiner Festplatte. Jede Zeile lässt sich in den Einstellungen lesen, bearbeiten oder löschen, und eine Antwort, die das Gedächtnis geändert hat, weist darauf hin und lässt dich die Änderung rückgängig machen.
 
 ## Selbst anpassen

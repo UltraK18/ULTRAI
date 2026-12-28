@@ -31,7 +31,7 @@ La aplicación y tus conversaciones se quedan en tu equipo. Las solicitudes van 
 
 | Sistema | Paquete | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Se actualiza automáticamente |
+| Windows 11 (x64) | `.msi` | Se actualiza automáticamente |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | La aplicación te avisa cuando sale una nueva versión |
 | macOS (Apple silicon · Intel) | `.dmg` | Sin notarizar — al abrirla por primera vez, autorízala en Privacidad y seguridad › Abrir igualmente |
 | Android 11 o posterior | `.apk` | Para seguir en el teléfono con el ULTRAI de tu equipo, haz clic en el botón del teléfono, al final de la barra lateral, y escanea el código QR |
@@ -91,13 +91,14 @@ Conecta varias y elige el modelo en cada mensaje. Si todavía no hay nada conect
 - **Investigación profunda** — Traza un plan, busca y lee en paralelo, y redacta un informe con citas que guardas como archivo.
 - **ULTRA** — Para el trabajo que se ramifica dentro de un proyecto de código: un planificador, agentes en paralelo con los modelos que asignes, verificación y, por último, una fusión.
 - **Tu teléfono** — La aplicación para Android abre el ULTRAI de tu equipo: los mismos chats, en vivo en ambos lados, con el micrófono, la cámara y las notificaciones del teléfono. En otros teléfonos puedes usar el navegador. Tu equipo tiene que estar encendido y, fuera de casa, los dos dispositivos necesitan una red privada como Tailscale. Si usas ULTRAI en varios equipos, la aplicación guarda una lista de ellos para que elijas.
-- **Voz** — Dicta en lugar de escribir, escucha las respuestas en voz alta o habla con el asistente como en una llamada. Necesitas una clave de API de Gemini.
+- **Voz** — Dicta en lugar de escribir, escucha las respuestas en voz alta o habla con el asistente como en una llamada. Para las llamadas necesitas una clave de API de Gemini.
 - **Chats que se pasan el trabajo** — Un chat puede pasarle una tarea a otro de cualquier pestaña, por ejemplo a un proyecto de código o a un lienzo de Studio.
 - **Probar otro camino** — Pide que se vuelva a generar una respuesta y conserva las dos versiones, o bifurca el chat desde cualquier respuesta; el original se queda como estaba.
 - **Señalar el punto exacto** — Selecciona una frase de una respuesta y cítala en tu siguiente mensaje. Pon un marcador en los mensajes a los que vayas a volver.
 - **Enseñárselo a alguien** — Guarda un chat o un lienzo como un solo archivo que se abre en cualquier navegador, o como imagen. Tú eliges qué se incluye y lo ves antes, exactamente como lo verán los demás.
 - **Tus otras aplicaciones** — Conecta servicios como Notion, Airtable, Linear y Atlassian con solo iniciar sesión.
 - **Tu propio Chrome** — Con la extensión del navegador, el asistente trabaja en tu Chrome real, dentro de su propio grupo de pestañas.
+- **Tu PC (beta)** — En un chat donde lo actives, el asistente abre programas en tu PC con Windows, hace clic y escribe por ti. Trabaja en segundo plano con su propio puntero y te deja a ti el ratón y el teclado. Cuando algo no se puede hacer así, la pantalla se pone roja para avisarte antes, y solo durante ese tiempo los usa.
 - **Memoria que puedes leer** — La memoria es Markdown guardado en tu disco. Cada línea se puede leer, editar o eliminar en Configuración, y una respuesta que haya cambiado la memoria lo indica y te permite deshacer el cambio.
 
 ## A tu medida

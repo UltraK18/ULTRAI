@@ -31,7 +31,7 @@ L’application et vos conversations restent sur votre ordinateur. Les requêtes
 
 | Système | Paquet | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Se met à jour automatiquement |
+| Windows 11 (x64) | `.msi` | Se met à jour automatiquement |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | L’application vous prévient quand une nouvelle version sort |
 | macOS (Apple silicon · Intel) | `.dmg` | Non notarisée — au premier lancement, autorisez-la dans Confidentialité et sécurité › Ouvrir quand même |
 | Android 11 ou version ultérieure | `.apk` | Pour retrouver sur le téléphone l’ULTRAI de votre ordinateur, cliquez sur le bouton du téléphone, en bas de la barre latérale, et scannez le code QR |
@@ -91,13 +91,14 @@ Connectez-en plusieurs et choisissez le modèle à chaque message. Si rien n’e
 - **Recherche approfondie** — Établit un plan, cherche et lit en parallèle, puis rédige un rapport avec ses sources, que vous conservez sous forme de fichier.
 - **ULTRA** — Pour le travail qui se ramifie dans un projet de code : un planificateur, des exécutants en parallèle sur les modèles que vous leur attribuez, une vérification, puis une fusion.
 - **Votre téléphone** — L’application Android ouvre l’ULTRAI de votre ordinateur : les mêmes conversations, en direct des deux côtés, avec le micro, l’appareil photo et les notifications du téléphone. Sur les autres téléphones, passez par le navigateur. Votre ordinateur doit être allumé et, hors de chez vous, les deux appareils ont besoin d’un réseau privé comme Tailscale. Si vous utilisez ULTRAI sur plusieurs ordinateurs, l’application en garde la liste pour que vous puissiez choisir.
-- **À la voix** — Dictez au lieu de taper, faites-vous lire les réponses ou discutez de vive voix, comme au téléphone. Il faut une clé API Gemini.
+- **À la voix** — Dictez au lieu de taper, faites-vous lire les réponses ou discutez de vive voix, comme au téléphone. Les appels nécessitent une clé API Gemini.
 - **Des conversations qui se passent le relais** — Une conversation peut confier une tâche à une autre, dans n’importe quel onglet, par exemple à un projet de code ou à un canevas de Studio.
 - **Essayer une autre piste** — Faites refaire une réponse et gardez les deux versions, ou créez une nouvelle branche de la conversation à partir de n’importe quelle réponse ; l’originale reste telle quelle.
 - **Pointer un passage précis** — Sélectionnez une phrase dans une réponse et citez-la dans votre prochain message. Placez un signet sur les messages auxquels vous reviendrez.
 - **Montrer à quelqu’un** — Enregistrez une conversation ou un canevas sous la forme d’un seul fichier qui s’ouvre dans n’importe quel navigateur, ou sous la forme d’une image. Vous choisissez ce qui y figure et le voyez d’abord, exactement comme les autres le verront.
 - **Vos autres applications** — Reliez des services comme Notion, Airtable, Linear et Atlassian en vous connectant à votre compte.
 - **Votre propre Chrome** — Avec l’extension de navigateur, l’assistant travaille dans votre vrai Chrome, au sein de son propre groupe d’onglets.
+- **Votre PC (bêta)** — Dans une conversation où vous l’activez, l’assistant ouvre des programmes sur votre PC Windows, clique et saisit du texte à votre place. Il travaille en arrière-plan avec son propre pointeur et vous laisse la souris et le clavier. Quand quelque chose ne peut pas se faire ainsi, l’écran devient rouge pour vous prévenir d’abord, et il ne s’en sert que pendant ce temps-là.
 - **Une mémoire lisible** — La mémoire est du Markdown sur votre disque. Chaque ligne peut être lue, modifiée ou supprimée dans les Paramètres, et une réponse qui a modifié la mémoire le signale et vous permet d’annuler le changement.
 
 ## À vous de l’adapter

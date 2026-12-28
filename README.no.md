@@ -31,7 +31,7 @@ Appen og samtalene dine blir værende på datamaskinen din. Forespørsler går r
 
 | System | Pakke | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Oppdaterer seg selv |
+| Windows 11 (x64) | `.msi` | Oppdaterer seg selv |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Appen gir beskjed når en ny versjon er ute |
 | macOS (Apple silicon · Intel) | `.dmg` | Ikke notarisert av Apple — ved første oppstart må du tillate den under Personvern og sikkerhet › Åpne likevel |
 | Android 11 eller nyere | `.apk` | Fortsett på telefonen med det du holder på med i ULTRAI på datamaskinen — klikk på telefonknappen nederst i sidefeltet, og skann QR-koden |
@@ -91,13 +91,14 @@ Koble til flere, og velg modell for hver melding. Hvis ingenting er koblet til e
 - **Dyptgående research** — Legger en plan, søker og leser parallelt, og skriver en rapport med kildehenvisninger som du beholder som en fil.
 - **ULTRA** — For arbeid som forgrener seg i et kodeprosjekt: en planlegger, parallelle agenter på modellene du tildeler, verifisering og til slutt en sammenslåing.
 - **Telefonen din** — Android-appen åpner ULTRAI fra datamaskinen din: de samme chattene, i sanntid på begge steder, med mikrofonen, kameraet og varslene på telefonen. På andre telefoner kan du bruke nettleseren. Datamaskinen må være på, og når du ikke er hjemme, må begge enhetene være på et privat nettverk som Tailscale. Bruker du ULTRAI på flere datamaskiner, har appen en liste over dem som du kan velge fra.
-- **Tale** — Dikter i stedet for å skrive, få svarene lest høyt, eller snakk det gjennom som i en telefonsamtale. Krever en API-nøkkel for Gemini.
+- **Tale** — Dikter i stedet for å skrive, få svarene lest høyt, eller snakk det gjennom som i en telefonsamtale. Samtaler krever en API-nøkkel for Gemini.
 - **Chatter som gir arbeid videre** — En chat kan gi en oppgave videre til en annen i hvilken som helst fane, for eksempel et kodeprosjekt eller et lerret i Studio.
 - **Prøv en annen vei** — Få et svar laget på nytt og behold begge versjonene, eller forgren chatten fra et hvilket som helst svar; originalen forblir som den var.
 - **Pek på det** — Marker en setning i et svar og siter den i neste melding. Sett bokmerke på meldingene du vil tilbake til.
 - **Vis det til noen** — Lagre en chat eller et lerret som én fil som kan åpnes i hvilken som helst nettleser, eller som et bilde. Du velger hva som skal med, og ser det først, nøyaktig slik andre kommer til å se det.
 - **De andre appene dine** — Koble til tjenester som Notion, Airtable, Linear og Atlassian ved å logge inn.
 - **Din egen Chrome** — Med nettleserutvidelsen jobber assistenten i den virkelige Chrome-nettleseren din, i sin egen fanegruppe.
+- **Din egen PC (beta)** — I en chat der du slår det på, åpner assistenten programmer på Windows-PC-en din, klikker og skriver for deg. Den jobber i bakgrunnen med sin egen peker og lar deg beholde mus og tastatur. Når noe ikke kan gjøres på den måten, blir skjermen rød for å si fra til deg først, og bare så lenge bruker den dem.
 - **Minne du kan lese** — Minnet er markdown på disken din. Hver linje kan leses, redigeres eller slettes i Innstillinger, og et svar som har endret minnet, sier fra om det og lar deg angre endringen.
 
 ## Tilpass det selv

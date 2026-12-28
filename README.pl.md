@@ -31,7 +31,7 @@ Aplikacja i rozmowy zostają na twoim komputerze. Zapytania trafiają prosto do 
 
 | System | Pakiet | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Aktualizuje się samodzielnie |
+| Windows 11 (x64) | `.msi` | Aktualizuje się samodzielnie |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Aplikacja informuje o nowej wersji |
 | macOS (Apple silicon · Intel) | `.dmg` | Brak notaryzacji Apple — przy pierwszym uruchomieniu zezwól na otwarcie w „Prywatność i ochrona” › „Otwórz mimo to” |
 | Android 11 lub nowszy | `.apk` | Aby na telefonie pracować dalej w ULTRAI z twojego komputera, kliknij przycisk telefonu na dole paska bocznego i zeskanuj kod QR |
@@ -91,13 +91,14 @@ Połącz kilka i wybieraj model do każdej wiadomości. Jeśli nic nie jest jesz
 - **Głębokie badanie** — Planuje, jak podejść do pytania, równolegle wyszukuje i czyta źródła, a potem pisze raport z przypisami, który zostaje u ciebie jako plik.
 - **ULTRA** — Do pracy, która rozgałęzia się w projekcie z kodem: planista, równolegli wykonawcy na przypisanych przez ciebie modelach, weryfikacja, a na końcu scalenie.
 - **Twój telefon** — Aplikacja na Androida otwiera ULTRAI z twojego komputera: te same czaty, na żywo w obu miejscach, a do tego mikrofon, aparat i powiadomienia telefonu. Na innych telefonach możesz używać przeglądarki. Komputer musi być włączony, a poza domem oba urządzenia potrzebują sieci prywatnej, takiej jak Tailscale. Jeśli masz ULTRAI na kilku komputerach, aplikacja przechowuje ich listę, z której możesz wybierać.
-- **Głos** — Dyktuj zamiast pisać, słuchaj odpowiedzi czytanych na głos albo omawiaj sprawy jak przez telefon. Potrzebny jest klucz API Gemini.
+- **Głos** — Dyktuj zamiast pisać, słuchaj odpowiedzi czytanych na głos albo omawiaj sprawy jak przez telefon. Do rozmów głosowych potrzebny jest klucz API Gemini.
 - **Czaty, które przekazują pracę** — Czat może przekazać zadanie do innego czatu na dowolnej karcie, na przykład do projektu z kodem albo na kanwę studia.
 - **Spróbuj inaczej** — Poproś o wygenerowanie odpowiedzi od nowa i zachowaj obie wersje albo rozgałęź czat od dowolnej odpowiedzi; oryginał zostaje bez zmian.
 - **Wskaż konkretnie** — Zaznacz zdanie w odpowiedzi i zacytuj je w następnej wiadomości. Dodaj zakładki do wiadomości, do których chcesz wrócić.
 - **Pokaż komuś** — Zapisz czat lub kanwę jako jeden plik, który otwiera się w każdej przeglądarce, albo jako obraz. Ty wybierasz, co się w nim znajdzie, i najpierw widzisz to dokładnie tak, jak zobaczą inni.
 - **Twoje inne aplikacje** — Połącz Notion, Airtable, Linear, Atlassian i inne usługi, logując się na swoje konto.
 - **Twój własny Chrome** — Dzięki rozszerzeniu przeglądarki asystent pracuje w twoim prawdziwym Chrome, we własnej grupie kart.
+- **Twój komputer (beta)** — W czacie, w którym to włączysz, asystent otwiera programy na twoim komputerze z Windows, klika i pisze za ciebie. Działa w tle z własnym wskaźnikiem, a mysz i klawiaturę zostawia tobie. Gdy czegoś nie da się zrobić w ten sposób, ekran robi się czerwony, żeby najpierw cię o tym uprzedzić, i tylko na ten czas asystent z nich korzysta.
 - **Pamięć, którą możesz przeczytać** — Pamięć to tekst w formacie markdown na twoim dysku. Każdy wiersz można przeczytać, edytować lub usunąć w Ustawieniach, a odpowiedź, która zmieniła pamięć, informuje o tym i pozwala to cofnąć.
 
 ## Zmieniaj po swojemu

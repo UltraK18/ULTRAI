@@ -31,7 +31,7 @@ Aplikacija i vaši razgovori ostaju na vašem računaru. Zahtjevi idu direktno p
 
 | Sistem | Paket | |
 | :--- | :--- | :--- |
-| Windows 10 / 11 (x64) | `.msi` | Sama se ažurira |
+| Windows 11 (x64) | `.msi` | Sama se ažurira |
 | Linux (x64) | `.deb` · `.rpm` · `.AppImage` | Aplikacija javlja kad izađe nova verzija |
 | macOS (Apple silicon · Intel) | `.dmg` | Apple nije notarizovao paket — pri prvom pokretanju dozvolite otvaranje u Privacy & Security › Open Anyway (Privatnost i sigurnost › Ipak otvori) |
 | Android 11 ili noviji | `.apk` | Nastavite na telefonu ono što radite u ULTRAI-ju na računaru — kliknite na dugme s telefonom na dnu bočne trake i skenirajte QR kod |
@@ -91,13 +91,14 @@ Povežite više njih i birajte model za svaku poruku. Ako još ništa nije povez
 - **Dubinsko istraživanje** — Razrađuje plan za pitanje, paralelno pretražuje i čita, a zatim piše izvještaj s navedenim izvorima, koji ostaje kod vas kao datoteka.
 - **ULTRA** — Za posao koji se u projektu s kodom grana na više strana: planer, paralelni izvršioci na modelima koje dodijelite, provjera, pa spajanje.
 - **Vaš telefon** — Android aplikacija otvara ULTRAI s vašeg računara: isti razgovori, uživo na oba mjesta, uz mikrofon, kameru i obavijesti telefona. Na drugim telefonima možete koristiti pretraživač. Računar mora biti uključen, a van kuće je za oba uređaja potrebna privatna mreža kao što je Tailscale. Ako ULTRAI imate na više računara, aplikacija čuva njihov spisak s kojeg možete birati.
-- **Glas** — Diktirajte umjesto da kucate, slušajte odgovore pročitane naglas ili razgovarajte kao preko telefona. Potreban je Gemini API ključ.
+- **Glas** — Diktirajte umjesto da kucate, slušajte odgovore pročitane naglas ili razgovarajte kao preko telefona. Za pozive je potreban Gemini API ključ.
 - **Razgovori koji predaju posao** — Razgovor može predati zadatak drugom razgovoru u bilo kojoj kartici, na primjer projektu s kodom ili studio platnu.
 - **Probajte drugačije** — Zatražite da se odgovor napravi ponovo i zadržite obje verzije, ili od bilo kojeg odgovora napravite novu granu razgovora; original ostaje kakav je bio.
 - **Pokažite tačno na to** — Odaberite rečenicu u odgovoru i citirajte je u sljedećoj poruci. Stavite oznaku na poruke kojima ćete se vraćati.
 - **Pokažite nekome** — Sačuvajte razgovor ili platno kao jednu datoteku koja se otvara u svakom pretraživaču, ili kao sliku. Vi birate šta ulazi i prvo to vidite tačno onako kako će vidjeti drugi.
 - **Vaše druge aplikacije** — Povežite servise kao što su Notion, Airtable, Linear i Atlassian prijavom na svoj račun.
 - **Vaš vlastiti Chrome** — Uz proširenje za pretraživač asistent radi u vašem pravom Chrome pretraživaču, u vlastitoj grupi kartica.
+- **Vaš računar (beta)** — U razgovoru u kojem to uključite, asistent otvara programe na vašem Windows računaru, klika i kuca umjesto vas. Radi u pozadini s vlastitim pokazivačem, a miš i tastaturu ostavlja vama. Kada se nešto ne može uraditi na taj način, ekran pocrveni da vas prvo upozori, i samo za to vrijeme asistent koristi vaš miš i tastaturu.
 - **Memorija koju možete pročitati** — Memorija je markdown na vašem disku. Svaki red možete pročitati, izmijeniti ili obrisati u postavkama, a odgovor koji ju je promijenio to naznači i omogućava vam da izmjenu poništite.
 
 ## Prilagodite po svome
